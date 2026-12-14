@@ -1,6 +1,10 @@
 # PlateScope | Hyderabad restaurant analysis
 
-**[Open the Hyderabad dashboard](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/)** · [Global dashboard](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/global.html) · [Download the complete project](https://github.com/kantamani67/PlateScope-Hyderabad-Restaurant-Analysis/archive/refs/heads/main.zip)
+## Live site
+
+**[Explore PlateScope Hyderabad](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/)**
+
+[Global dashboard](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/global.html) · [Download the complete project](https://github.com/kantamani67/PlateScope-Hyderabad-Restaurant-Analysis/archive/refs/heads/main.zip)
 
 **Where could you order lunch for ₹200 with a delivery estimate of 30 minutes or less?** Among 900 historical Hyderabad listings, 94 also meet a 4.0 rating threshold. Of these, 20 list biryani. The median delivery estimate across all listings is 41 minutes. These are historical estimates, not current offers or observed delivery times.
 
@@ -56,3 +60,7 @@ python -m streamlit run app.py
 [Zomato Restaurants Data by Shruti Mehta](https://www.kaggle.com/datasets/shrutimehta/zomato-restaurants-data) on Kaggle, listed as CC0. The bundled CSV and country workbook are original inputs. [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson) provides public-domain map geometry. This implementation is independent and unaffiliated with Zomato.
 
 The data is historical. Some names and cuisine labels contain source encoding errors. A restaurant listing is one ID, and a brand may have many outlets. Use local prices within a single country. Source currency labels can be inconsistent. No conversion is assumed.
+
+---
+
+**GitHub** · [@kantamani67](https://github.com/kantamani67)

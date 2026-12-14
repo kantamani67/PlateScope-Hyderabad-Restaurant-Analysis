@@ -40,3 +40,6 @@ else:
 st.plotly_chart(chart,width='stretch')
 st.dataframe(d,hide_index=True)
 st.download_button('Download report',d.to_csv(index=False),view+'.csv','text/csv')
+
+st.divider()
+st.markdown('GitHub · [@kantamani67](https://github.com/kantamani67)')
