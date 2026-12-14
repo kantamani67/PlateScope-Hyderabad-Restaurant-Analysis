@@ -1,6 +1,6 @@
 # PlateScope | Hyderabad restaurant analysis
 
-[Download the complete project](https://github.com/kantamani67/PlateScope-Hyderabad-Restaurant-Analysis/archive/refs/heads/main.zip)
+**[Open the Hyderabad dashboard](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/)** · [Global dashboard](https://kantamani67.github.io/PlateScope-Hyderabad-Restaurant-Analysis/global.html) · [Download the complete project](https://github.com/kantamani67/PlateScope-Hyderabad-Restaurant-Analysis/archive/refs/heads/main.zip)
 
 **Where could you order lunch for ₹200 with a delivery estimate of 30 minutes or less?** Among 900 historical Hyderabad listings, 94 also meet a 4.0 rating threshold. Of these, 20 list biryani. The median delivery estimate across all listings is 41 minutes. These are historical estimates, not current offers or observed delivery times.
 
