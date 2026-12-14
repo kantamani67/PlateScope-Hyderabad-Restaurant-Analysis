@@ -53,6 +53,6 @@ python -m streamlit run app.py
 
 ## Data and attribution
 
-[Zomato Restaurants Data by Shruti Mehta](https://www.kaggle.com/datasets/shrutimehta/zomato-restaurants-data) on Kaggle, listed as CC0. The bundled CSV and country workbook are original inputs. [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson) provides public-domain map geometry. The [Tech With Prateek project](https://github.com/techwithprateek/data-analysts-projects-101/tree/main/01-zomato-restaurant-analysis) inspired the project brief. This implementation is independent and unaffiliated with Zomato.
+[Zomato Restaurants Data by Shruti Mehta](https://www.kaggle.com/datasets/shrutimehta/zomato-restaurants-data) on Kaggle, listed as CC0. The bundled CSV and country workbook are original inputs. [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson) provides public-domain map geometry. This implementation is independent and unaffiliated with Zomato.
 
 The data is historical. Some names and cuisine labels contain source encoding errors. A restaurant listing is one ID, and a brand may have many outlets. Use local prices within a single country. Source currency labels can be inconsistent. No conversion is assumed.
