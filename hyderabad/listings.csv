@@ -1,0 +1,901 @@
+listing,name,rating,cuisines,rupees,minutes
+14667,Pista House,4.3,"Biryani, North Indian, Chinese, Kebab, Seafood, Ice Cream, Desserts, Beverages",350,22
+14668,New King Safina Hotel,4.4,"Mughlai, Biryani, North Indian",350,18
+14669,Pizza Hut,4.0,"Pizza, Pasta, Italian, Desserts, Beverages",350,38
+14670,Al Farooj Sonu Kabab,3.9,"Chinese, North Indian",350,23
+14671,4M Biryani House,4.2,"Biryani, Hyderabadi, North Indian, Chinese",350,49
+14672,Lassi Shop,4.2,"Ice Cream, Beverages, Shake, Desserts, Fast Food, Street Food, Coffee",350,24
+14673,Al Rabea Al Arabi Cafeteria,4.4,"Wraps, Sandwich, Burger, Fast Food",350,32
+14674,MS Bakery,4.2,"Pizza, Rolls, Fast Food, Desserts, Bakery",350,35
+14675,Shah Ghouse Hotel & Restaurant,4.1,"North Indian, Mughlai, Chinese, Mandi, Biryani, Shawarma, Desserts",350,26
+14676,McDonald's,4.0,"Burger, Fast Food",350,36
+14677,Chotu's The Food People,3.8,"North Indian, Chinese, Biryani",350,24
+14678,Food Track,4.3,"Fast Food, Burger, Sandwich, Pizza, Shake, Beverages",350,29
+14679,Al Akbar Fast Food Corner,4.2,"Chinese, Beverages",150,17
+14680,Shah Ghouse Special Shawarma,4.1,"Shawarma, Bakery, Beverages",150,27
+14681,Red Oven Bakers,4.3,"Bakery, Pizza, Burger, Sandwich, Fast Food",150,32
+14682,MS Bakery & Sweets,4.4,"Bakery, Desserts, Fast Food, Pizza",150,29
+14683,Lucky Restaurant,4.2,"North Indian, Arabian, Continental, Chinese, Seafood, Mughlai, Desserts, Beverages",150,28
+14684,Hotel Shadab,4.3,"North Indian, Mughlai, Kebab, Chinese, Biryani, Fast Food, Beverages",150,20
+14685,Cream Stone Ice Cream,4.3,"Ice Cream, Desserts",150,23
+14686,Burger King,4.1,"Burger, Fast Food",150,38
+14687,KS Bakers,4.0,"Bakery, Fast Food, Pizza, Burger",150,37
+14688,Al Rabea Mandi House,4.2,Mandi,150,19
+14689,Paradise Biryani,3.7,"Biryani, North Indian, Kebab, Chinese, Desserts",150,26
+14690,Pista House - Premium Lounge,4.2,"Biryani, Chinese, Italian, North Indian, Oriental, Seafood, Desserts, Beverages",150,28
+14691,Red Bucket Biryani,3.7,Biryani,200,32
+14692,Karachi Bakery,4.2,"Bakery, Chinese, Pizza, Sandwich, Italian, Wraps, Street Food, Fast Food",200,20
+14693,La Pino'z Pizza,4.1,"Pizza, Pasta, Italian, Fast Food",200,44
+14694,Akbar Fast Food,3.6,"South Indian, North Indian",200,18
+14695,KFC,4.1,"Burger, Fast Food, Biryani, Desserts, Beverages",200,26
+14696,Tipsy Topsy Bakery,4.0,"Bakery, Burger, Rolls, Pizza, Fast Food, Chinese",200,23
+14697,Baba Bakery,4.1,"Bakery, North Indian, Desserts, Fast Food",200,29
+14698,Masqati Ice Cream,4.4,"Ice Cream, Desserts, Pizza, Fast Food, Street Food, Beverages",200,30
+14699,WOW! Momo,4.1,"Momos, Fast Food, Tibetan, Sichuan, Beverages",200,31
+14700,The Belgian Waffle Co.,4.3,"Waffle, Pancake, Desserts, Ice Cream, Beverages",200,48
+14701,Krupa Mess & Tiffins,3.7,"South Indian, Chinese, North Indian, Sichuan, Pizza",200,37
+14702,Zomoz - The Momo Company,4.2,"Momos, Chinese, Fast Food",200,35
+14703,Al Madina Fast Food Centre,4.1,"Chinese, Mughlai, Biryani",100,22
+14704,Agra Mithai Ghar & Restaurant,4.2,"Street Food, Sandwich, Mithai, Beverages",100,19
+14705,Safeena Bakery & Sweets,4.3,"Bakery, Fast Food, Street Food, Andhra",100,27
+14706,Bawarchi,4.2,"North Indian, Chinese, Seafood, Biryani, Mughlai, Desserts",100,36
+14707,Cafe Niloufer,4.4,"Cafe, Tea, Bakery, Fast Food, Desserts, Sandwich, Beverages",100,44
+14708,Tibb's Frankie - Serving Rolls Since 1969,4.3,Rolls,100,37
+14709,Balaji Santosh Family Dhaba,4.1,"Chinese, North Indian, Ice Cream, Beverages",100,38
+14710,Kritunga,4.0,"North Indian, South Indian, Chinese, BBQ, Biryani, Sichuan, Desserts, Beverages",100,45
+14711,Mohammedia Shawarma,3.5,"Shawarma, Kebab, Fast Food",100,44
+14712,Grill 9,3.8,"Arabian, North Indian, Lebanese, Chinese, Shawarma, BBQ, Desserts, Beverages",100,50
+14713,Santosh Dhaba,4.0,"North Indian, Chinese, Italian, Biryani, Pizza, Pasta, Fast Food, Desserts",100,40
+14714,Natural Ice Cream,4.6,"Ice Cream, Desserts",100,23
+14715,Lucky Multicuisine Restaurant,3.8,"North Indian, Chinese, Seafood, Mughlai, Biryani, Shawarma, Mandi",200,48
+14716,Shree Santosh Family Dhaba,4.1,"North Indian, Chinese, Biryani, Desserts, Beverages",200,42
+14717,Kwality Wall’s Frozen Dessert and Ice Cream Shop,4.5,"Ice Cream, Desserts",200,26
+14718,Swiss Castle,4.5,"Bakery, Street Food",200,23
+14719,Azam Hotel,4.3,"Biryani, North Indian",200,48
+14720,Scoops Ice Cream,4.5,"Ice Cream, Desserts, Pizza",200,18
+14721,Kritunga Restaurant-Jagavi's,4.1,"Andhra, Mughlai, Seafood, Biryani, Chinese, North Indian",200,37
+14722,FB Cakes,4.3,Bakery,200,35
+14723,Red Bucket Biryani,4.0,"Biryani, Fast Food",200,42
+14724,NIC Ice Creams,4.4,"Ice Cream, Desserts",200,30
+14725,Subway,4.0,"Healthy Food, Fast Food, Sandwich, Salad, Wraps, Beverages",200,30
+14726,Meridian Restaurant,4.2,"Biryani, North Indian, Seafood, Chinese, Kebab, Mughlai",200,49
+14727,Kinara Grand,4.1,"North Indian, Biryani, Oriental, Chinese, Seafood",300,50
+14728,Cafe 555 & Aqeeq Restaurant,4.3,"Hyderabadi, North Indian, Mughlai, Chinese, Seafood, Biryani, Shawarma, Desserts",300,41
+14729,The Thickshake Factory,4.1,"Shake, Beverages",300,35
+14730,Bakingo,4.4,"Bakery, Desserts",300,39
+14731,Dadu's,4.3,"Mithai, Desserts, Street Food, Bakery",300,39
+14732,Hotel Rumaan,4.3,"Biryani, Chinese, North Indian",300,18
+14733,G. Pulla Reddy Sweets,4.4,"Mithai, Desserts",300,24
+14734,Hotel Swagath Grand,4.1,"North Indian, Biryani, Chinese, Seafood, Andhra, Sichuan, Ice Cream, Beverages",300,42
+14735,CakeZone,4.1,"Bakery, Desserts",300,36
+14736,Makers Of Milkshakes,4.2,"Shake, Beverages, Ice Cream, Waffle",300,30
+14737,Indian Bakery,4.3,"Bakery, Desserts, Mithai, Fast Food, Pizza, Burger",300,49
+14738,Brown Bear Bakers,3.9,"Bakery, Pancake, Desserts, Sandwich, Burger, Pizza, Fast Food",300,37
+14739,Imperial Multi Cuisine Restaurant,4.2,"North Indian, Mughlai, Kebab, Chinese, Seafood, Biryani, Desserts",250,24
+14740,Wendy's Burgers,4.2,"Burger, Fast Food, Beverages",250,36
+14741,Pista House Zafrani Tea,4.6,"Tea, Beverages",250,18
+14742,Hilton Restaurant,4.3,"Biryani, North Indian, Chinese, Mughlai, Seafood, Desserts",250,42
+14743,Haldiram's Restaurant,4.3,"Mithai, South Indian, North Indian, Healthy Food, Fast Food, Desserts, Beverages",250,32
+14744,Royal Juice Centre,4.2,"Juices, Fast Food, Shake, Salad, Pizza, Burger, Shawarma",250,44
+14745,Balaji Santosh Dhaba,3.9,"North Indian, Biryani, Chinese",250,32
+14746,Yours Universe - Bakes & Cakes,4.1,"Bakery, Fast Food",250,45
+14747,Baskin Robbins - Ice Cream Desserts,4.4,"Ice Cream, Desserts, Beverages",250,30
+14748,Fancy Ice Cream,4.2,"Desserts, Ice Cream",250,20
+14749,MS Mandi & Shawarma,4.0,"North Indian, Mandi, Fast Food, Pizza, Shawarma, Burger, Shake, Beverages",250,31
+14750,New Santosh Dhaba,3.6,"North Indian, Chinese, Biryani, Beverages",250,32
+14751,Hotel Sitara Grand,4.0,"North Indian, Chinese, Andhra, Biryani, Seafood, Mughlai, Ice Cream, Beverages",200,58
+14752,The Exotic Shawarma,4.2,"Fast Food, Beverages, Shake, Pizza, Momos, Shawarma",200,37
+14753,Chickpet Donne Biryani House,4.1,"Biryani, Andhra",200,37
+14754,Lucky's Biryani House,3.6,"North Indian, Chinese, Biryani",200,36
+14755,Shawarma House,3.5,"Fast Food, Shawarma",200,31
+14756,Airport Bawarchi Restaurant,4.3,"North Indian, Chinese, Mughlai, Biryani",200,34
+14757,Sri Abhiruchi Biryani & Chinese Fast Food,4.2,"Biryani, Chinese, Seafood, North Indian, Hyderabadi, Sichuan",200,30
+14758,Bahar Biryani Cafe,3.9,"Biryani, North Indian, Chinese, Mughlai, Beverages",200,36
+14759,Bakewell Cake House,4.3,"Bakery, Desserts, Fast Food",200,44
+14760,Taiba Bakery & Cafe,4.1,"Bakery, Fast Food, South Indian, Beverages, Shake, Pizza, Burger, Tea",200,30
+14761,Leon's Burgers & Wings,4.3,"Burger, Wraps, Fast Food",200,40
+14762,Hot Bucket Biryani,3.6,"Biryani, South Indian",200,28
+14763,Aroma Restaurant,4.1,"Biryani, Chinese, North Indian",250,40
+14764,Amba Bhawani Hotel,3.8,"South Indian, Biryani, Chinese",250,49
+14765,Theobroma,4.4,"Bakery, Desserts, Fast Food, Beverages",250,28
+14766,Cafe Bahar,4.3,"Hyderabadi, North Indian, Chinese",250,33
+14767,Mujtaba Grills,3.9,"BBQ, Sichuan, Chinese, Seafood, Biryani, North Indian, Mandi, Beverages",250,55
+14768,Faasos - Wraps & Rolls,4.1,"Rolls, Wraps, North Indian",250,31
+14769,Royal Juice Center,4.2,"Juices, Beverages, Fast Food, Shake",250,41
+14770,EatFit,3.7,"Healthy Food, North Indian, Pizza, Burger, Biryani, Chinese, Beverages, Desserts",250,41
+14771,Mandi King Arabian Restaurant,4.1,"Mandi, Kebab, Desserts",250,27
+14772,Delhi Mithai Wala,4.4,"Mithai, Street Food",250,43
+14773,Sri Narsing Bhelpuri & Juice Centre,4.0,"North Indian, Fast Food, Street Food, Chinese, Beverages, Pizza, Momos",250,50
+14774,Papadams Blue,4.0,"North Indian, Chinese, Mughlai, Kebab, Biryani, Andhra",250,51
+14775,Santosh Family Dhaba,4.0,"North Indian, Chinese, Biryani",150,43
+14776,Alpha Hotel,4.1,"North Indian, Chinese, Fast Food, Ice Cream, Tea",150,44
+14777,Mandi King Arabian Restaurant,3.9,"Arabian, Mandi, Seafood, Kebab, Desserts",150,49
+14778,Five Star Chicken,3.6,"Fast Food, Burger, Rolls",150,42
+14779,Cake L'amore,4.0,"Bakery, Desserts",150,41
+14780,Ohri's Cake Nation,4.4,"Bakery, Desserts, Ice Cream",150,30
+14781,Almond House,4.6,Mithai,150,41
+14782,Food Zone 2,4.0,Chinese,150,44
+14783,RoosterX,4.3,"Shawarma, Sandwich, Burger, Fast Food, BBQ",150,42
+14784,Aroma Family Restaurant,3.5,"Hyderabadi, North Indian, Chinese, Biryani, Shawarma",150,31
+14785,Arabian Central,4.3,"Arabian, Shawarma, Wraps, Burger, Fast Food",150,33
+14786,Minerva Sweets,4.4,"Street Food, Sandwich, Juices, Shake",150,42
+14787,Jumera Hotel,4.5,Biryani,250,40
+14788,Hotel Sohail,4.3,"North Indian, Mughlai, Kebab, Chinese, Beverages, Desserts",250,27
+14789,Capital Multi Cuisine Restaurant,4.0,"Biryani, Chinese, North Indian, Mughlai",250,34
+14790,Bombay Juice,4.0,"Beverages, Chinese, Fast Food",250,59
+14791,Potful - Claypot Biryanis,4.4,"Biryani, Kebab, Mughlai, North Indian, Desserts, Beverages",250,76
+14792,Vellanki Foods,4.4,Mithai,250,50
+14793,Mandi House Arabian Restaurant,4.1,"North Indian, Mandi, Arabian, Desserts",250,28
+14794,Sahara Bakers,3.6,"Chinese, Bakery, Sichuan, Pizza, Burger, Fast Food, Desserts",250,41
+14795,Masqati Ice Cream,4.4,"Desserts, Fast Food, Street Food, Pizza, Ice Cream, Beverages",250,21
+14796,Sarvi Restaurant,4.1,"North Indian, Mughlai, Kebab, Chinese, Seafood, Desserts, Beverages",250,47
+14797,Go Fresh - The Pizza House,4.2,"Pizza, Burger, Fast Food",250,43
+14798,A1 Chicken Pakoda Point,4.3,"Chinese, Biryani, Shawarma, North Indian",250,26
+14799,Sha Sha Shandaar Shawarma,4.3,"Fast Food, Shawarma",200,41
+14800,AB's - Absolute Barbecues,3.6,"Biryani, BBQ, Kebab, North Indian, Desserts",200,49
+14801,Madhur Sweets,4.5,"Mithai, Desserts",200,36
+14802,New Alams,4.2,"North Indian, Street Food",200,28
+14803,Spicy Restaurant,4.0,"North Indian, Chinese, Arabian, Biryani, Continental, Mughlai, Seafood, Desserts",200,48
+14804,Nausheen Fruit Juice Centre,4.5,"Juices, Beverages",200,25
+14805,Imperial Multicuisine Restaurant,4.1,"North Indian, Chinese, Mughlai, Biryani, Beverages, Desserts",200,38
+14806,California Burrito,4.3,"Mexican, Healthy Food, American, Salad, Fast Food, Beverages",200,56
+14807,Bikanervala,4.4,"North Indian, South Indian, Chinese, Street Food, Fast Food, Bakery, Desserts, Beverages",200,38
+14808,Sri Santosh Family Dhaba,4.1,"South Indian, Chinese, North Indian, Biryani, Fast Food",200,40
+14809,1989 Pizza & Thick Shake's,4.0,"Shake, Coffee, Beverages, Fast Food, Pizza, Pasta, Desserts",200,41
+14810,Deccan Elite,4.2,"North Indian, Mughlai, Chinese, Biryani",200,44
+14811,Luckys Spice,3.7,"Chinese, Sichuan, Biryani, Fast Food, Street Food",150,56
+14812,Hotel Niagara,3.8,"North Indian, Biryani, Arabian, Chinese, Mandi, Seafood, Kebab",150,25
+14813,King Khaja Hotel,4.4,"Hyderabadi, Biryani, Fast Food",150,24
+14814,Hari Dosa,4.1,"South Indian, Chinese, Fast Food, Desserts, Pizza, Burger",150,47
+14815,Pista House - Cakes & Desserts,4.3,"Bakery, Desserts",150,18
+14816,Papaji-Da-Dhaba,4.0,"North Indian, Mughlai, Chinese, Biryani",150,35
+14817,Krispy Kreme,4.3,"Desserts, Beverages, Coffee",150,45
+14818,Deccan Bakery And Sweet,4.2,"Bakery, Mithai, Fast Food",150,35
+14819,Chicken Shawarma Hub,3.2,"Fast Food, Shawarma",150,45
+14820,Hotel Nakshatra Grand,3.7,"North Indian, Chinese, South Indian, Biryani, Mughlai, Seafood, Desserts, Beverages",150,42
+14821,Parampara- 'The Mithai Shop',4.0,"Mithai, Desserts, Bakery, Street Food",150,50
+14822,Subbayya Gari Hotel,3.8,South Indian,150,30
+14823,Starbucks Coffee,4.1,"Cafe, Coffee, Fast Food, Desserts, Beverages",350,40
+14824,Peshawar,4.1,"North Indian, Seafood, Biryani, Kebab, Mughlai",350,24
+14825,Sai Tipsy Topsy Bakers,4.1,"Bakery, Fast Food, Chinese, Pizza, Burger",350,45
+14826,Norfest - The Dhaba,4.0,"North Indian, Chinese",350,35
+14827,Rachit's Krishnatunga Restaurant,4.2,"North Indian, Chinese, Biryani, South Indian",350,36
+14828,Amantran Bengali Restaurant,4.2,"Bengali, Chinese, Sichuan",350,45
+14829,Krishna Food Court,3.9,"Chinese, Biryani, North Indian",350,42
+14830,Just Bake,3.7,Bakery,350,47
+14831,Varalakshmi Tiffins,4.3,South Indian,350,27
+14832,Kamat Hotel,4.3,"North Indian, South Indian, Chinese, Sandwich, Ice Cream, Beverages",350,28
+14833,Al Kareem Hotel,4.3,Hyderabadi,350,46
+14834,Mataam Al Yamani,3.9,"Arabian, Mandi",350,36
+14835,Nikhil's Hot & Spice Chinese Fast Food,4.2,"Chinese, Sichuan, Shawarma",150,31
+14836,Amfah Hotel,4.0,"Biryani, North Indian",150,41
+14837,Shalimar Sweets,4.1,"Mithai, Chinese, Shawarma",150,50
+14838,Blue Sea Restaurant,4.3,"North Indian, Biryani",150,29
+14839,Temptations,4.3,"Ice Cream, Desserts, Street Food, Pizza, Sandwich, Burger",150,44
+14840,Cheesiaano Pizza,3.8,"Pizza, Fast Food",150,57
+14841,Rayala Vari Ruchulu,3.6,"North Indian, Seafood, Asian, Chinese, Biryani, Mughlai, South Indian, Beverages",150,56
+14842,Mr. Bakers,3.7,"Bakery, Desserts, Sandwich, Pizza, Burger, Hot dogs, Fast Food",150,56
+14843,The Lassi Corner,3.8,"Juices, Shake, Coffee, Beverages, Sandwich, Fast Food, Street Food, Desserts",150,35
+14844,Iqbal Cafe,4.4,"Hyderabadi, Biryani",150,16
+14845,Mohammed's Shawarma,4.3,"Fast Food, Shawarma, Pizza, Burger, Wraps",150,41
+14846,Emerald Mithai Shop,4.5,Mithai,150,39
+14847,Shadaan Restaurant,4.3,"North Indian, Chinese, Hyderabadi",200,28
+14848,Vasireddy Swagruha Foods,4.1,"Mithai, Street Food",200,38
+14849,Balaji Family Dhaba,4.1,"North Indian, Chinese, Biryani",200,32
+14850,MRCB,3.3,Mughlai,200,42
+14851,LunchBox - Meals and Thalis,4.1,North Indian,200,34
+14852,Rice Bowl,3.9,"North Indian, South Indian",200,40
+14853,WOW! China,3.6,"Chinese, Oriental, Asian, Sichuan, Seafood",200,60
+14854,Taco Bell,3.8,"Mexican, Fast Food, Wraps",200,31
+14855,Chinese Wok,3.8,"Chinese, Sichuan, Momos, Asian",200,49
+14856,Fishland Express,4.0,"North Indian, Biryani, Chinese, South Indian, Andhra, Sichuan, Beverages",200,49
+14857,Mr. Doner House,3.9,"Fast Food, Lebanese, Beverages, Shake, Pizza, Burger",200,39
+14858,Mohammedia Shawarma,4.1,"North Indian, Street Food, Beverages, Shawarma",200,43
+14859,Grand Bawarchi Restaurant,4.3,"Chinese, Biryani, Mandi, Seafood, North Indian, Kebab",250,25
+14860,Mandar,4.1,"North Indian, Chinese, Andhra, Mandi, Mughlai, Kebab, Biryani, Desserts",250,46
+14861,Subbayya Gari Hotel,3.9,"South Indian, North Indian, Desserts",250,49
+14862,Mysore Bakery,3.9,"Bakery, Fast Food, Continental",250,54
+14863,Behrouz Biryani,4.4,"Biryani, Kebab, Hyderabadi, Lucknowi",250,45
+14864,Star Hotel,3.3,"Chinese, Biryani",250,47
+14865,Al Hashmi Fast Food,4.2,"North Indian, Chinese",250,32
+14866,Hotel Shubham Palace,4.2,"North Indian, Biryani, Chinese, South Indian, Andhra, Seafood, Desserts, Beverages",250,41
+14867,Sweet Truth - Cake and Desserts,4.0,"Desserts, Bakery, Ice Cream",250,29
+14868,Fruitoholic,4.6,"Healthy Food, Juices, Shake, Beverages",250,41
+14869,Lucky Restaurant,3.7,"Mughlai, Chinese, Arabian, Biryani, Sichuan, Shawarma",250,49
+14870,Sri Raja Rajeswari Fruit Juices & Salads,4.4,"Juices, Salad, Healthy Food",250,46
+14871,Chat Corner,4.3,Street Food,100,36
+14872,Rollsking,4.3,"Rolls, North Indian, Fast Food",100,55
+14873,Zed's Bakers Inn,3.9,"Bakery, Fast Food, Chinese, Desserts, Shake, Pizza, Burger",100,49
+14874,Garden Restaurant,4.1,"North Indian, Biryani, Chinese",100,42
+14875,D-Lite Frankie,3.9,"Rolls, Momos, Fast Food",100,47
+14876,Sri Sai Food Court,4.1,South Indian,100,48
+14877,Famous Sweets And Bakers,3.9,"Bakery, Mithai, Street Food, Pizza, Burger, Desserts",100,49
+14878,Adam Bakers,3.7,"Bakery, Fast Food",100,49
+14879,Chutneys,4.3,"South Indian, North Indian, Chinese, Desserts, Beverages",100,56
+14880,Chop Sticks,4.0,"Chinese, Momos, Sichuan",100,53
+14881,Delight Delicious,4.3,"Bakery, Pizza, Fast Food, Chinese, Sandwich, Burger, Street Food, Sichuan",100,55
+14882,Babai Grand Hotel,3.8,"South Indian, Chinese, Fast Food, Biryani",100,39
+14883,ibaco,4.4,Desserts,150,31
+14884,Big Byte,4.1,"Chinese, Fast Food, Bakery, Desserts, Pizza, Burger",150,51
+14885,Istanbul,4.1,Wraps,150,26
+14886,Santosh Family Dhaba,4.2,"North Indian, Chinese, Biryani, Desserts, Beverages",150,37
+14887,Ram Ki Bandi,4.1,South Indian,150,41
+14888,Sri Balaji Mithai Bhandar,4.0,Mithai,150,20
+14889,King Khaja Beef Mandi House,4.2,"Mandi, Fast Food, Lebanese, Biryani, Burger, Shawarma",150,28
+14890,Haldiram's Sweets and Namkeen,4.3,"Mithai, North Indian, Desserts",150,23
+14891,Swathi Mess & Dhaba,4.1,"North Indian, Chinese, Sichuan",150,27
+14892,Grameen Kulfi,4.5,"Ice Cream, Desserts",150,30
+14893,Spicy Hub,4.2,"North Indian, Chinese, Sichuan, Biryani, Kebab, Seafood",150,39
+14894,Samosa Singh,3.7,"Street Food, North Indian, Beverages",150,34
+14895,Polar Bear,4.0,"Ice Cream, Desserts, Shake",150,38
+14896,Shree Golden Palace,3.9,"North Indian, Biryani, Chinese, South Indian",150,34
+14897,Bhattad Ki Idli - Rambharose Bhandar,4.2,South Indian,150,35
+14898,Famous Ice Creams,4.1,"Desserts, Ice Cream",150,25
+14899,Aritaaku Bhojanam,3.8,"Biryani, South Indian",150,48
+14900,Cafe Bahar,3.8,"Biryani, North Indian, Chinese, Kebab, South Indian, Seafood, Desserts, Beverages",150,44
+14901,King Ghouse Restaurant,4.3,"North Indian, Chinese, Mandi, Sichuan, Kebab, Mughlai, Biryani",150,27
+14902,Green Treat Vegetarian Food Court,3.9,"South Indian, Chinese, Fast Food, North Indian, Street Food, Biryani, Sandwich, Beverages",150,40
+14903,Landmaark Family Restaurant,4.1,"North Indian, Mughlai, Chinese, Biryani, Kebab, Desserts",150,45
+14904,Keshav Reddy Sweets,4.1,"Mithai, Fast Food, Bakery, Street Food",150,63
+14905,Ulavacharu,3.7,"Andhra, Chinese, Desserts, Shake, Beverages",150,44
+14906,Roll Zone,4.2,"Rolls, Momos",150,36
+14907,Louis Burger,4.1,"Burger, Fast Food",350,41
+14908,Crystal Restaurant & Bar,4.0,"Chinese, North Indian, Mughlai, Seafood, Biryani",350,41
+14909,Bakeway Bakers,4.0,Bakery,350,59
+14910,Madhu Restaurant,3.8,"North Indian, Chinese, Biryani, Desserts, Beverages",350,53
+14911,House Of Milkshakes,4.3,"Beverages, Shake",350,42
+14912,Yashwanth Pizza Den,4.0,"Pizza, Sandwich, Burger, Fast Food, Chinese, Shake, Beverages",350,47
+14913,New Green Bawarchi,4.0,"North Indian, Chinese, Biryani, Seafood, Mandi, Desserts, Beverages",350,50
+14914,D Lite Frankies And Foods,3.8,"Chinese, Shawarma, North Indian, Kebab, Biryani, Fast Food, Beverages",350,51
+14915,Bakers 'Q',4.0,"Bakery, Fast Food, Desserts, Sandwich, Burger, Rolls, Pizza",350,40
+14916,Burrito Ice Cream,4.3,"Ice Cream, Desserts, Beverages",350,30
+14917,RK Sweets & Juices,4.3,"Bakery, Mithai, Street Food, Burger, Beverages",350,48
+14918,Harley's Fine Baking,4.4,Bakery,350,43
+14919,Bake Delight Bakery,3.7,"Bakery, Fast Food, Chinese",100,49
+14920,Ramnagar Bawarchi,3.7,"North Indian, South Indian, Biryani, Andhra, Roast Chicken",100,45
+14921,Sri Mahalaxmi Reddy Brother's Tiffins & Fast Food,4.3,"South Indian, Chinese",100,36
+14922,Bahar Cafe,3.9,"Mughlai, Chinese, South Indian, Biryani, North Indian, Kebab, Desserts, Beverages",100,58
+14923,WarmOven Cake & Desserts,4.2,"Bakery, Desserts, Ice Cream, Shake, Beverages",100,35
+14924,Lassi Shop,4.3,"Fast Food, Burger, Beverages, Shake, Juices, Ice Cream",100,36
+14925,Mithaiwala,4.2,"Mithai, Bakery, Street Food",100,42
+14926,Veggie Chinese,4.1,"Chinese, North Indian, Fast Food",100,34
+14927,Siddi Fast Food,4.0,"Chinese, Pasta, Fast Food, North Indian, Sichuan",100,28
+14928,Hotel Akbar Darbar,4.4,"Hyderabadi, Street Food, Biryani, Kebab",100,31
+14929,Hyderabad Zyqa Restaurant,4.0,"North Indian, Chinese, Seafood, Biryani, Mughlai, Sichuan, Desserts",100,50
+14930,Redaan Restaurant,4.2,"Biryani, Chinese, Mughlai, Kebab, North Indian",100,24
+14931,Platform 65,3.7,"North Indian, Chinese, South Indian, Biryani, Ice Cream, Desserts, Beverages",250,41
+14932,Big Bowl,3.8,"Chinese, Thai, Seafood",250,46
+14933,Universal Kebabs & Biryani,4.0,"North Indian, Chinese, Biryani, Seafood",250,49
+14934,Kwality Wall’s Frozen Dessert And Ice Cream Shop,4.4,"Ice Cream, Desserts",250,26
+14935,Alhamdulillah Hotel,4.2,"Mughlai, Mandi, Chinese, Sichuan, Seafood, Biryani, Rolls, Desserts",250,25
+14936,Conçu,4.6,"Cafe, Coffee, Continental, Italian, Pizza, Burger, Sandwich, Beverages",250,49
+14937,Andhra Meals And Tiffins,4.2,Andhra,250,45
+14938,Blue Fox,4.2,"North Indian, Chinese",250,49
+14939,The Dessert Heaven - Pure Veg,4.2,"Desserts, Bakery",250,40
+14940,The Friger Co.,3.7,"Burger, Fast Food, Shake, Desserts",250,53
+14941,Siddique Kabab Centre,4.2,"North Indian, Chinese",250,46
+14942,Spice 9 Restaurant,4.1,"Hyderabadi, North Indian, Chinese, Mughlai, Kebab, Biryani, Seafood",250,33
+14943,Sandwich Eatery,3.9,"Fast Food, Sandwich, Shake, Beverages, Burger, Coffee",150,48
+14944,Bab Al Mandi,4.0,"Arabian, Mandi, Fast Food, North Indian, Biryani, Mughlai",150,56
+14945,Hotel Mukarram,4.2,"Biryani, North Indian",150,46
+14946,Mashallah Shawarma,3.9,"Rolls, Shawarma",150,34
+14947,Arun Ice Creams,4.2,"Ice Cream, Desserts",150,36
+14948,Sultan Darbar,4.3,"Mughlai, North Indian, Chinese",150,43
+14949,Ruchi Currys,3.6,"North Indian, South Indian, Biryani, Mithai, Desserts",150,38
+14950,Mayur Pan House,3.8,"Street Food, Pizza, Sandwich, Paan, Beverages, Ice Cream",150,59
+14951,Sri Sai Raghavendra Udupi Veg,4.3,"South Indian, North Indian",150,30
+14952,Nirudyogi Food Court,4.0,"Chinese, Biryani",150,40
+14953,Captain Cook,4.0,"North Indian, Mughlai, Chinese",150,37
+14954,Sarvi Restaurants & Bakers,4.1,"North Indian, Mughlai, Biryani, Hyderabadi, Chinese, Pizza, Fast Food, Bakery",150,50
+14955,Moghul's Paradiez Biryani House,3.7,"Biryani, Mughlai, Hyderabadi, Chinese, North Indian, Seafood, Desserts",300,56
+14956,Hotel SVM Grand,4.2,"North Indian, Chinese, Mughlai, Seafood, Street Food, Biryani, Desserts, Beverages",300,30
+14957,Al Armaan Hotel,4.0,"Hyderabadi, Biryani",300,41
+14958,Krishtunga Restaurant,3.8,"South Indian, Seafood, North Indian, Mughlai, Chinese, Biryani",300,48
+14959,Fruit Bite Natural Juices & Salads,4.5,"Juices, Salad",300,45
+14960,Santosh Dhaba,3.7,"North Indian, Chinese, Biryani",300,26
+14961,Baker Street,4.1,"Bakery, Chinese, Sandwich, Burger, Pizza, Fast Food",300,33
+14962,Doner King,4.2,"Arabian, Fast Food",300,32
+14963,Kathmandu Momos,4.4,Momos,300,50
+14964,Al Madina Chinese Fast Food,4.0,"Hyderabadi, Chinese",300,33
+14965,Onesta,3.4,"Pizza, Pasta, Fast Food, Desserts, Beverages",300,52
+14966,MS Have More Restaurant,4.0,"Mughlai, Kebab, Chinese, Seafood, Shawarma, North Indian, Mandi, Biryani",300,53
+14967,The Chocolate Room,4.0,"Cafe, Italian, Mexican, Fast Food, Desserts, Beverages, Sichuan, Pizza",200,46
+14968,Nazeer Juice Center,4.2,"Juices, Beverages, Desserts, Shake",200,21
+14969,Alhamdulilah Juice Centre,4.0,"Juices, Shake, Beverages, Desserts",200,29
+14970,The Frozen Village,3.9,"Italian, Chinese, Beverages, Fast Food, Desserts, Ice Cream, Pizza, Burger",200,62
+14971,Swagath Hotel,4.3,"South Indian, Chinese, North Indian",200,26
+14972,Silver Plate Multi Cuisine Restaurant,4.1,"North Indian, Mughlai, Seafood, Biryani, Chinese",200,43
+14973,Gabru Di Chaap,3.9,"North Indian, Burger, Beverages",200,47
+14974,Deccan Bakers and Sweet House,4.1,"Bakery, Street Food, Rolls",200,36
+14975,Ambika Tiffin Center,4.4,South Indian,200,36
+14976,Shree Balaji Family Dhaba,4.0,"North Indian, Chinese, South Indian",200,44
+14977,D Whirl Street,4.2,"Pizza, Burger, Fast Food, Beverages, Shake",200,51
+14978,Jaggu Mithai,4.3,"Mithai, Desserts, Beverages",200,48
+14979,Punjabi Paratha House,4.0,North Indian,50,40
+14980,Have More Restaurant & Bakers,3.9,"North Indian, Chinese, Seafood",50,46
+14981,Oven Basket,4.1,"Bakery, Chinese, Fast Food, Sichuan, Pizza, Burger",50,43
+14982,Qutub Shahi Kitchens,3.8,"Arabian, Biryani, Chinese, Mughlai, Mandi, North Indian, Sichuan, Shawarma",50,46
+14983,New Delhi Mithai Wala,4.1,"Mithai, Street Food",50,42
+14984,Home Plate by EatFit,3.7,"Healthy Food, North Indian, Ice Cream, Desserts, Beverages",50,34
+14985,Kwality Wall’s Frozen Dessert and Ice Cream Shop,4.2,"Ice Cream, Desserts",50,21
+14986,Big Bawarchi,4.2,"Biryani, Hyderabadi",50,41
+14987,Zaiqa Darbar,4.0,"Chinese, North Indian, Seafood",50,50
+14988,Aazebo,4.2,"Arabian, Mandi, Mughlai",50,57
+14989,Cafe Coffee Day,4.2,"Cafe, Coffee, Tea, Shake, Beverages, Sandwich, Fast Food, Desserts",50,32
+14990,100N,4.1,"Wraps, Sandwich, Healthy Food, Fast Food, Juices, Shake, Beverages, Salad",50,55
+14991,Chung Hua Restaurant,4.3,"Chinese, Sichuan, Seafood, Ice Cream, Beverages",350,44
+14992,Sri Santosh Family Dhaba,4.2,"North Indian, Biryani, Beverages",350,42
+14993,Zaitun,4.2,"North Indian, Chinese, Mughlai, Kebab, Seafood, Mandi",350,33
+14994,Grill Station,3.9,"Fast Food, Lebanese, Shawarma",350,34
+14995,Minerva Coffee Shop,4.4,"South Indian, Tea",350,40
+14996,Arabian Shawarma,3.9,"Shawarma, Fast Food",350,39
+14997,Akson Restaurant,4.3,"Kerala, Andhra, Beverages",350,51
+14998,Angaara 5,4.0,"North Indian, Chinese, Mughlai, Sichuan",350,34
+14999,Sahadeva Reddy Chaat & Snacks,4.2,"Street Food, Fast Food",350,33
+15000,Al Ammar Arabian Cafeteria,4.1,"Lebanese, Wraps, Fast Food, Beverages",350,32
+15001,Santosh Dhaba,3.5,"North Indian, Chinese, Biryani, Sichuan, Sandwich, Pizza, Salad, Beverages",350,27
+15002,4 Seasons,4.1,"North Indian, Chinese, Seafood, Biryani",350,65
+15003,Snazzy Ice Cream,4.3,Ice Cream,100,26
+15004,Alishan Restro,4.1,"Chinese, Momos, Rolls",100,24
+15005,The Kunafa Station,3.5,"Desserts, Lebanese",100,44
+15006,Stop N Go Bakers,4.3,"Pizza, Burger, Fast Food, Chinese",100,39
+15007,Momo Zone - The Momo Company,4.0,"Momos, Fast Food, Desserts, Burger, Wraps",100,41
+15008,Exotic Momos,4.2,"Momos, Fast Food, Beverages",100,55
+15009,Hotel City Diamond,4.2,"Biryani, Mughlai, Chinese",100,33
+15010,Sunny Bakers,4.1,"Bakery, Desserts, Fast Food, Lebanese, Pizza, Burger, Shawarma",100,62
+15011,Barbeque Nation,3.9,"BBQ, North Indian, Biryani, Kebab, Continental, Chinese, Desserts, Beverages",100,49
+15012,Sri Raghavendra Tiffins and Meals,4.1,"South Indian, Street Food",100,27
+15013,A1 Pakoda House,4.1,"Fast Food, Lebanese, Biryani, Chinese, Sichuan",100,33
+15014,Blue Sea Tea & Snacks,4.3,"Street Food, Desserts, Tea",100,47
+15015,Maa Santosh Family Dhaba,3.9,"Chinese, North Indian, Biryani, Fast Food",200,56
+15016,Mr. Faddy,4.3,"Fast Food, Burger, Beverages",200,65
+15017,Great Indian Khichdi by EatFit,3.8,"Healthy Food, North Indian, South Indian, Ice Cream, Desserts, Beverages",200,38
+15018,Shahi Dastarkhwan,4.0,"North Indian, Chinese, Seafood, Kebab, Mughlai, Biryani, Desserts, Beverages",200,42
+15019,Crusto's - Cheese Burst Pizza,4.0,"Pizza, Italian, Fast Food, Beverages",200,56
+15020,Biggies Burger,4.2,"Burger, Wraps, Fast Food, Desserts, Beverages, Shake",200,47
+15021,Blockbuster Biryani,4.0,"Biryani, Shawarma",200,43
+15022,The Nosh Bistro,4.3,"Fast Food, Sandwich, Burger, Pizza, Mexican, Beverages",200,56
+15023,Big Bowl Chinese,3.8,"Chinese, Sichuan",200,43
+15024,Mandi@36,4.1,"Arabian, Mandi, Fast Food, Desserts, Beverages",200,52
+15025,Delish By Home's Kitchen,4.2,"North Indian, South Indian, Chinese",200,42
+15026,Country Oven,4.0,"Bakery, Desserts, Fast Food",200,47
+15027,Hotel Nakshatra Inn,3.9,"Chinese, Sichuan, South Indian, Seafood, North Indian, Biryani",300,45
+15028,7 Sisters,4.1,"Asian, North Eastern, Assamese, Seafood",300,51
+15029,Hotel Sandarshini,4.3,"South Indian, North Indian, Chinese, Beverages",300,36
+15030,Suruchi Grand,3.8,"North Indian, Chinese",300,43
+15031,Delhi Mithaiwala,4.1,"Mithai, Street Food, Desserts",300,53
+15032,Frost Bakery,3.8,"Bakery, Desserts",300,47
+15033,Captain Kunafa,4.2,"Desserts, Turkish",300,32
+15034,Bismillah Hotel,4.3,"Hyderabadi, Mughlai, Biryani",300,33
+15035,Khichdi Express,3.9,"North Indian, Salad, Beverages",300,54
+15036,Ovenfresh Cakes and Desserts,3.9,"Bakery, Desserts, Ice Cream, Mithai, Beverages",300,33
+15037,King's Palace,3.7,"Biryani, Chinese, North Indian, Mughlai, Kebab",300,41
+15038,N Village Restaurant,4.2,"North Indian, Chinese, Mughlai, Biryani, Kebab, Seafood",300,39
+15039,Mughal Restaurant,4.2,"North Indian, Chinese, Biryani, Mughlai, Kebab, Desserts",200,40
+15040,Shero Home Food - Andhra,4.1,"Andhra, South Indian, Desserts",200,45
+15041,Burhanpur Khowa Jalebi,4.2,Mithai,200,19
+15042,AL-Baik Arabian Cafeteria,4.2,"Wraps, Burger, Sandwich, Fast Food",200,30
+15043,Bombay Chowpati Chat Bhandar,3.9,"Fast Food, Street Food",200,34
+15044,Yashodamma Tiffins,3.9,South Indian,200,39
+15045,Sithara Food Court,3.8,"South Indian, Chinese",200,53
+15046,Chaat Chaska,4.4,Street Food,200,33
+15047,Marhaba Shawarma & Wraps,3.9,"Salad, Wraps, Fast Food, Shawarma, Shake",200,39
+15048,Sagar Papaji Ka Dhaba,4.2,"North Indian, Mughlai, Biryani, Seafood, Kebab, Beverages",200,32
+15049,Wholesale Cakes,4.0,"Bakery, Shawarma, Fast Food",200,38
+15050,Sri Santosh Dhaba,3.9,"North Indian, Mughlai, Biryani, Chinese",200,42
+15051,Hotel SVM Grand,4.0,"North Indian, Biryani, Andhra, Chinese",350,47
+15052,New Balapur Bawarchi Restaurant,3.9,"South Indian, Chinese, Biryani, Seafood",350,41
+15053,Sherton Restaurant,4.2,"Mughlai, Hyderabadi, Chinese, Biryani",350,32
+15054,C5 Food Court,3.9,"Chinese, Fast Food",350,50
+15055,Hotel City Diamond,4.2,"Biryani, Hyderabadi",350,55
+15056,Fruitfull,4.1,"Healthy Food, Desserts",350,36
+15057,Grand Bawarchi,3.7,"Fast Food, Shawarma, Biryani",350,53
+15058,Astoria Restaurant,3.4,"Hyderabadi, North Indian, Seafood, Chinese, Mughlai, Biryani, Desserts, Beverages",350,37
+15059,Abhiruchi Swaghruha Foods,4.5,Mithai,350,48
+15060,The Biryani Life,3.5,"Biryani, Kebab, North Indian",350,36
+15061,Balkrishna Santosh Family Dhaba,4.1,"North Indian, Chinese, Biryani",350,56
+15062,Mr. Pulao,3.6,"Andhra, North Indian, Biryani",350,35
+15063,The Good Bowl,4.1,"Asian, Pasta, Biryani",200,37
+15064,Minerva Coffee Shop,4.3,"South Indian, North Indian, Chinese, Sichuan, Desserts, Ice Cream, Beverages",200,36
+15065,Peppanizze,3.8,"Fast Food, Pizza, Sandwich, Shake, Beverages",200,49
+15066,Sai Charan Dhabha,4.2,"North Indian, Chinese",200,24
+15067,Al Saud Bait Al Mandi,4.2,"Arabian, Mandi",200,33
+15068,Golden Zaiqa Restaurant,4.2,"Biryani, Chinese, North Indian, Seafood",200,47
+15069,Santosh Family Dhaba,4.0,"North Indian, Chinese, Biryani",200,35
+15070,Shahi Rasoi Multicuisine Family Restaurant,4.1,"Chinese, North Indian, BBQ, Arabian, Sichuan, Seafood, Desserts, Beverages",200,47
+15071,Friends Shawarma,4.2,Shawarma,200,41
+15072,Teapical,4.0,"Tea, Beverages, Chinese, Sandwich, Rolls, Fast Food, Street Food, Momos",200,44
+15073,Balaji Santhosh Dhaba,4.0,"North Indian, Chinese, Biryani",200,31
+15074,Sharmaji Pav Bhaji Centre,4.1,"North Indian, Chinese",200,39
+15075,Mandi King Delite Arabian Restaurant,4.0,"Mandi, North Indian, Mughlai, Seafood, Chinese, Desserts",200,44
+15076,Al Hashmi Arabian Shawarma & Fast Food,3.9,"Fast Food, Shawarma",200,32
+15077,Shree Radhee Pure Veg Family Dhaba,4.1,"Chinese, North Indian, Biryani, Beverages",200,43
+15078,Mandi King Xclusive Arabian Restaurant,4.0,"Mandi, Mughlai, North Indian, Seafood, Chinese, Arabian, Desserts, Beverages",200,51
+15079,Vivaha Bhojanambu,3.9,"Andhra, North Indian, Chinese, Desserts, Beverages",200,50
+15080,The Momo Co.,3.9,"Momos, Chinese",200,47
+15081,Kings Mezbaan Restaurant,3.8,"Mughlai, North Indian, Chinese, Biryani",200,33
+15082,Hunger Planet,4.2,"Pizza, Fast Food, Wraps, Sandwich, Shake, Beverages",200,53
+15083,Lassi N Shakes,4.0,"Beverages, Burger, Pizza, Sandwich, Fast Food, Ice Cream, Shake, Waffle",200,31
+15084,Hotel Anand Bhavan Tiffins & Meals,3.9,"South Indian, Beverages",200,42
+15085,Just Parantha,4.3,North Indian,200,45
+15086,Firangi Bake,4.0,"Italian, Mexican, Desserts",200,40
+15087,Shubh Laxmi Dhaba,4.1,"North Indian, Chinese, Biryani, Beverages",100,27
+15088,Hotel Swagath,4.3,"South Indian, Beverages",100,23
+15089,WOW! Chicken by WOW! Momo,3.7,"American, Fast Food, Burger, Beverages",100,60
+15090,Pizza Time,4.2,"Fast Food, Pizza, Sandwich",100,45
+15091,Pathemari Kerala Restaurant,4.4,"Kerala, Biryani, South Indian",100,33
+15092,Gulbarga's Mama Puri And Special Snacks,4.4,"Mithai, Street Food",100,22
+15093,N Village,4.2,"North Indian, Chinese, South Indian, Biryani, Beverages",100,40
+15094,John's Pizza,4.1,"Pizza, Fast Food, Burger",100,56
+15095,Hotel Sri Raghavendra,3.7,"North Indian, South Indian, Chinese",100,46
+15096,Balaji Santosh Family Dhaba,3.6,"North Indian, Chinese",100,37
+15097,Veggie Chinese Fast Food,4.1,"Chinese, Sichuan, Pizza",100,46
+15098,K&C Bakers & Confectioners,4.1,"Bakery, Fast Food, Beverages, Pizza, Burger",100,40
+15099,Indian King Restaurant,3.4,"Chinese, North Indian, Fast Food, Biryani, Momos",100,43
+15100,Mahalaxmi Tiffin Centre,4.3,South Indian,100,48
+15101,Ohri's Eatmor,4.2,"Fast Food, North Indian, Sandwich, Italian, Pizza, Ice Cream, Desserts, Beverages",100,37
+15102,Yuva Fast Food Court,3.9,"North Indian, Chinese, Biryani",100,46
+15103,Lucky Star Restaurant,3.6,"South Indian, North Indian, Street Food, Chinese, Biryani",100,50
+15104,Turkish Doner,3.2,"Lebanese, Fast Food, Arabian, Shawarma",100,33
+15105,Arabian Food Court,4.3,"Rolls, Burger, Fast Food",100,37
+15106,Tea Time,4.0,"Tea, Shake, Beverages",100,33
+15107,Chai Point,4.2,"Tea, Coffee, Beverages, Shake, Fast Food, Rolls, Desserts",100,49
+15108,Italian Pizzeria,3.3,"Pizza, Fast Food, Burger, Pasta, Sandwich, Shake",100,57
+15109,Euphoria Bakers,4.6,"Bakery, Desserts",100,25
+15110,Lassi Store,3.9,"Beverages, Desserts, Ice Cream, Fast Food, Coffee",100,62
+15111,Shaandar Shawarma By Roxtarz,4.3,"Fast Food, Shawarma",250,54
+15112,Hotel Galaxy Paradise,3.5,"Biryani, Chinese, Street Food, North Indian",250,46
+15113,Taji's Food Court,4.1,"Chinese, South Indian, North Indian",250,40
+15114,Biryani House,3.3,"Biryani, Chinese, North Indian, Rolls, Momos",250,52
+15115,Let's Scoop Ice Cream Cafe,4.2,"Ice Cream, Desserts, Fast Food, Shake",250,42
+15116,Max Ice Cream & Bakers,4.1,"Ice Cream, Desserts, Pizza",250,28
+15117,New York Waffles & Dinges,3.3,"Waffle, Desserts, Beverages, Bakery, Ice Cream",250,35
+15118,Noodles Hong Kong Centre,4.2,"Chinese, Sichuan, North Indian, Fast Food",250,58
+15119,Gelatica Gelato - Ice Cream,4.1,"Ice Cream, Desserts",250,33
+15120,Shiva Sai Reddy Sweets & Chaat,4.4,"Mithai, Street Food",250,45
+15121,Punjabi Desi Paratha,4.0,North Indian,250,54
+15122,Coffee Cream,4.0,"Fast Food, Desserts, Beverages, Pasta, Pizza, Sandwich, Italian, Chinese",250,30
+15123,Feel In Saudi,3.4,"Arabian, Lebanese, North Indian, Juices, Beverages, Shawarma",150,33
+15124,Balaji Dhaba,3.9,"North Indian, Chinese",150,55
+15125,Agra Sweets,4.4,"Mithai, Street Food",150,46
+15126,Burger Division,4.3,Burger,150,62
+15127,Hibacci -North East Asian Kitchen,4.2,"Asian, Momos, Korean, Sushi, Beverages, Burmese, Japanese",150,69
+15128,Pizza Xpress,3.2,"Pizza, Burger, Fast Food",150,56
+15129,Mr Chef Mandi House,3.8,Mandi,150,48
+15130,Tabla,4.0,"North Indian, Chinese, Andhra, Mughlai, Kebab, Biryani, South Indian, Desserts",150,62
+15131,Biryaniwalla & Co - The Pride Of Hyderabad,3.9,"Biryani, North Indian, Chinese, South Indian, Kebab, Desserts, Beverages",150,69
+15132,Hi King Bakers,4.4,"Fast Food, Pizza, Burger, Sandwich, Chinese, Bakery, Desserts",150,33
+15133,The Wrap House,4.2,"Wraps, Burger, Lebanese, Fast Food",150,40
+15134,Universal Al Mataam Mandi Kebab & Biryani,4.0,"Arabian, Shawarma, Chinese, Biryani, Kebab",150,50
+15135,DMC - Desi Masala Chat,4.1,Street Food,100,48
+15136,Balaji Mukesh Mithai Bhandar,4.4,Mithai,100,26
+15137,Lavish Family Restaurant,4.1,"North Indian, Chinese, Mughlai, Biryani, Mandi, Kebab, Desserts, Beverages",100,47
+15138,Chinese Pavilion,4.3,"Chinese, Seafood, Desserts, Beverages",100,53
+15139,Pizzas And More,3.6,"Pizza, Sandwich",100,62
+15140,Sri Raghavendra Tiffins,4.2,South Indian,100,24
+15141,Pakka Local,4.1,"Andhra, Kebab, Chinese, North Indian, Biryani, Chettinad, Mughlai",100,56
+15142,Turkish Central,3.7,"Turkish, Lebanese, Shawarma",100,42
+15143,Santosh Family Dhaba,3.9,"Chinese, Biryani, North Indian",100,43
+15144,Dosa Factory,4.0,"South Indian, Fast Food, Street Food",100,40
+15145,Masqati True Juice,4.1,"Street Food, Fast Food, Beverages, Shake",100,25
+15146,Chai Kings,4.5,"Beverages, Fast Food, Street Food, Tea",100,32
+15147,Shawarma Treat,3.5,"Fast Food, Shawarma",150,60
+15148,Keventers - Milkshakes & Desserts,4.0,"Shake, Beverages, Desserts",150,41
+15149,Pista Bakery,4.3,Fast Food,150,38
+15150,Chaayos Chai+Snacks=Relax,4.2,"Tea, Street Food",150,42
+15151,Auberry The Bake Shop,4.1,"Desserts, Coffee, Beverages",150,31
+15152,Crispy Hub,4.0,"Burger, Fast Food, Pizza",150,57
+15153,Frykiki,3.5,"Cafe, Coffee, Shake, Burger, Sandwich, Pizza, Mexican, Fast Food",150,54
+15154,Naintara,4.2,"North Indian, Fast Food, Momos, Wraps, Sandwich, Pizza, Desserts, Beverages",150,41
+15155,Biryani Culture,4.2,"Biryani, Chinese, South Indian, Street Food, Kebab, North Indian",150,40
+15156,Hotel Savera,4.3,"Biryani, Hyderabadi",150,26
+15157,The Shawarma Joint,4.2,Shawarma,150,40
+15158,Mubarak Darbar,4.3,"Mughlai, Hyderabadi, Chinese, Biryani, Fast Food, Kebab, Roast Chicken",150,32
+15159,Amaravathi Family Restaurant,4.1,"North Indian, Chinese, Andhra, South Indian, Kebab, Biryani",300,51
+15160,Dwaraka Veg Restaurant,4.2,"South Indian, North Indian, Chinese, Biryani, Beverages, Desserts",300,30
+15161,Italian Express,3.8,"Chinese, Fast Food, Pizza, Pasta, Italian",300,50
+15162,Balaji Mangalam Family Restaurant,3.9,"North Indian, Chinese, Biryani, Beverages",300,44
+15163,Minerva Sweets,4.4,Mithai,300,43
+15164,Bismillah Arabian Shawarma,4.1,Shawarma,300,31
+15165,Sri Balaji Family Dhaba,4.2,"North Indian, Chinese, Biryani",300,42
+15166,Sri Balaji Prithviraj Family Dhaba,4.1,"Fast Food, North Indian, Chinese, Biryani, Beverages",300,34
+15167,Al - Hamoor Arabian Restaurant,4.0,"Mandi, Desserts",300,37
+15168,Eagles Pizza,3.8,"Pizza, Fast Food",300,54
+15169,Sri Balaji Mithai Bhandar,4.4,"Mithai, Street Food",300,24
+15170,Geetha Tiffins,4.3,South Indian,300,47
+15171,Ice And Spice,4.0,"Fast Food, Lebanese, Desserts",200,53
+15172,Tewari Brothers Mithaiwala,4.3,"Mithai, Desserts, Street Food",200,38
+15173,Royal Fast Food Centre,3.7,"Chinese, Sichuan",200,40
+15174,Friend's Food Court,4.0,"Chinese, Fast Food",200,46
+15175,Hotel Ashoka Grand Udupi Veg,3.5,"South Indian, Chinese",200,42
+15176,Noor Food Court,4.3,"Fast Food, Momos, Lebanese, Sandwich, Chinese",200,22
+15177,Third Wave Coffee,4.2,"Cafe, Coffee, Tea, Beverages, Sandwich, Fast Food, Desserts, Pizza",200,47
+15178,Vajra Indo - Chinese Fooderia,4.1,"Chinese, Pasta, Shawarma, Fast Food, Beverages",200,43
+15179,Papaji's Kitchen,4.0,"North Indian, Biryani, Kebab",200,45
+15180,FCH - Fried Chicken Hub,4.1,"Fast Food, Burger, Wraps",200,51
+15181,Patel's Delights,4.4,"Street Food, Mithai, Gujarati",200,34
+15182,Jai Balaji Mithai Bhandar,4.0,"Mithai, Street Food",200,34
+15183,Chennai Tiffins Pure Veg,4.2,"South Indian, North Indian, Chinese",100,27
+15184,Sri Santhosh Family Dhaba,4.0,"North Indian, Chinese, Biryani, Desserts",100,39
+15185,Venkateshwara Chinese Fast Food Centre,4.2,Chinese,100,34
+15186,Coffee And More,4.3,"Fast Food, Coffee, Beverages",100,46
+15187,Sri Sai Chinese Fast Food,4.3,Chinese,100,42
+15188,Balaji Papalal Mithai Bhandar,3.7,"Mithai, Street Food",100,52
+15189,Pure Veg meals by LunchBox,4.0,North Indian,100,34
+15190,Asoka Restaurant,3.9,"Street Food, Chinese, North Indian, Biryani",100,32
+15191,Sri Ruchi Restaurant,4.2,"Andhra, North Indian, Biryani, Chinese",100,32
+15192,Yummy Bee,4.5,"Desserts, Pizza, Bakery, Sandwich, Cafe",100,44
+15193,Meena Bakery,4.4,"Bakery, Fast Food, Pizza, Burger",100,41
+15194,Dimmy Food Court,4.1,"North Indian, Chinese, Biryani, Pasta",100,53
+15195,Maks Kitchen,4.3,"North Indian, Chinese, Mughlai",300,56
+15196,Lassi Booth,3.8,"Beverages, Fast Food, Chinese, North Indian, Shake, Coffee",300,53
+15197,Amay Tiffin Corner,4.1,"South Indian, Street Food, Juices, Beverages",300,31
+15198,Eat - Hot Chinese Fast Food,3.9,Chinese,300,57
+15199,Biryanis And More,3.9,"Biryani, North Indian, Andhra, Chinese, Sichuan",300,50
+15200,Ghrelin Cafe & Patisserie,4.3,"Cafe, Continental, Italian, Fast Food, Pizza, Desserts, Beverages, Burger",300,37
+15201,Essa Shawarma,3.4,"Fast Food, Shawarma",300,32
+15202,Natural Fruits & Juices,4.1,"Juices, Salad, Beverages, Shake",300,46
+15203,Veggie Chinese,4.2,"Chinese, North Indian, Biryani",300,39
+15204,Food House,3.3,"North Indian, Chinese, Rolls, Biryani, Kebab",300,48
+15205,Sai Kailash Dhaba,3.7,"Chinese, North Indian, Biryani, Beverages",300,47
+15206,Vibe Food Lounge,3.7,"Pizza, Fast Food, Shake, Beverages",300,55
+15207,The Tea Planet,3.6,"Tea, Beverages, Shake, Sandwich, Fast Food, Coffee",100,45
+15208,Shahi Zaiqa,3.9,"Arabian, Mughlai, Chinese, Mandi, Shawarma",100,28
+15209,Zaffran Mataam Alarabi,4.2,"Arabian, Biryani, Mandi, Mughlai, Desserts",100,23
+15210,Abhi Ruchilu,3.5,"Biryani, Chinese",100,29
+15211,Express By ABs,3.7,"Biryani, BBQ, Kebab, North Indian, Desserts",100,43
+15212,Govind Dosa,4.2,South Indian,100,48
+15213,UBQ by Barbeque Nation,4.0,"BBQ, North Indian, Chinese, Street Food, Kebab, Beverages, Desserts",100,52
+15214,Juice World,4.3,"Pizza, Fast Food, Street Food, Healthy Food, Juices, Shake, Beverages, Desserts",100,31
+15215,Shero Home Food - Andhra,3.7,"South Indian, Andhra, Desserts",100,47
+15216,Al Saba Restaurant,3.8,"Mughlai, Chinese, North Indian",100,55
+15217,Mohammedia Mandi House,3.9,"North Indian, Seafood, Chinese, Biryani, Mandi, Mughlai, Shawarma, Desserts",100,39
+15218,Eclair De Cake,4.2,"Bakery, Desserts",100,43
+15219,Sai Charan Dhaba 2,4.2,"North Indian, Chinese, Biryani",200,47
+15220,Cravings Cafe,4.3,"Cafe, Pizza, Fast Food",200,43
+15221,Indira Darshini,3.9,"Chinese, Biryani, North Indian",200,42
+15222,Ameerpet Bawarchi,3.8,Biryani,200,56
+15223,Feranoz,4.4,"Cafe, Bakery, Desserts, Pizza, Fast Food, Beverages, Italian",200,51
+15224,Nandu Fresh Fruit Juice Centre,3.9,"Beverages, Juices, Shake, Healthy Food",200,29
+15225,Swap,4.0,"Healthy Food, Salad, North Indian, Pasta, Sandwich",200,58
+15226,Sri Raghavendra Tiffins,4.3,South Indian,200,33
+15227,Royal Tiffin Centre,4.0,"South Indian, Street Food, Beverages",200,31
+15228,Balaji Chat Bhandar,4.2,Street Food,200,31
+15229,Krishna Santosh Family Dhabha,4.0,"North Indian, Chinese, Biryani, Beverages",200,54
+15230,The Juice Time,4.1,"Beverages, Juices, Shake",200,52
+15231,Mandilicious,4.1,"Arabian, Chinese, North Indian, Mandi",300,38
+15232,NR's Nandini Sudha,4.4,"North Indian, Chinese, South Indian, Mughlai, Desserts, Beverages",300,27
+15233,Jain Kitchen Pure Vegetarian Restaurant,4.2,"North Indian, Chinese, Fast Food, Kebab, Beverages",300,39
+15234,NOTO - Healthy Ice Cream,4.3,Ice Cream,300,30
+15235,HRX by EatFit,4.1,"Healthy Food, Continental, Mediterranean, Burger, Desserts, Wraps, Pizza, Salad",300,41
+15236,Drunken Monkey,3.8,"Beverages, Juices, Shake, Coffee, Healthy Food, Sandwich, Mexican, Wraps",300,38
+15237,Rafi International Fruit Juice Centre,4.3,"Juices, Shake, Beverages, Salad",300,47
+15238,Zafar's Fine Dine,4.3,"Arabian, North Indian, Mughlai, Chinese, Mandi, Sichuan, Desserts",300,52
+15239,Vamshi's Noodles House,4.2,Chinese,300,38
+15240,VNR Fresh Juice Center,3.6,"Beverages, Ice Cream, Salad",300,42
+15241,Dum Safar Biryani by Barbeque Nation,4.2,"Biryani, North Indian, Kebab, BBQ, Beverages, Desserts",300,44
+15242,Sri Durga Udupi Tiffins & Meals,4.0,South Indian,300,35
+15243,4 Chili's Kitchen,4.1,"Biryani, Mughlai, Kebab, Seafood, Hyderabadi, Chinese, North Indian",300,36
+15244,AL - Baik,3.3,"Sandwich, Burger, Shawarma, Street Food",300,35
+15245,Sri Krishna Sweets,4.6,"Mithai, Desserts, Street Food",300,43
+15246,Puffs n Cakes,4.0,"Bakery, Desserts, Street Food, Pizza",300,67
+15247,Naseeb Hotel,4.0,Hyderabadi,300,35
+15248,Al Arabia Shawarma,4.2,Shawarma,300,39
+15249,Haiku,4.4,"Oriental, Chinese, Sushi, Japanese, Korean, Malaysian, Beverages",300,65
+15250,Chinese Hut Fast Food,4.0,"Chinese, Sichuan, North Indian",300,34
+15251,Royal Tiffin Centre,4.0,South Indian,300,61
+15252,Sammis Shawarma,4.1,"Fast Food, Shawarma",300,57
+15253,Shawarma Street,3.9,"Fast Food, Sandwich, Chinese, Burger, Sichuan, Shawarma",300,64
+15254,Al-Labbaik Shawarma,3.6,Shawarma,300,36
+15255,Al Arabian Wraps,4.1,"Wraps, Fast Food, Beverages",150,31
+15256,Hotel Ghar Pakwan,4.3,"North Indian, Mughlai, Hyderabadi",150,28
+15257,Sri Sai Bakery,3.7,"Bakery, Desserts, Fast Food, Beverages",150,40
+15258,Natural Juice Cycle,4.4,"Juices, Shake, Desserts, Beverages",150,38
+15259,Kabul Darbar,4.2,"North Indian, Arabian, Afghan, Mandi, Mughlai",150,42
+15260,Olio - The Wood Fired Pizzeria,3.8,"Pizza, Fast Food, Italian, Beverages",150,59
+15261,Mandi Town,3.7,"Arabian, Mandi, Desserts",150,59
+15262,Shah Shawarma,3.9,Shawarma,150,37
+15263,Beijing Bites,3.9,"Chinese, Fast Food, Sichuan, Momos, Continental, Seafood",150,56
+15264,Cake Tres Bon,4.0,"Bakery, Desserts",150,56
+15265,Sai Gokul,4.1,"Street Food, Chinese, Pizza",150,43
+15266,The Brooklyn Creamery - Healthy Ice Cream,4.0,"Ice Cream, Desserts",150,28
+15267,Burhanpur Khowa Jalebi,4.1,"Desserts, Mithai",100,34
+15268,Paradise Fast Food & Juice,3.9,"North Indian, South Indian, Chinese, Kebab, Sichuan",100,47
+15269,Nani Cakes,4.3,Bakery,100,42
+15270,Biryani Ustad,3.7,Biryani,100,63
+15271,Secret Kitchen,4.1,"Chinese, South Indian, North Indian, Biryani, Lebanese, Sichuan",100,45
+15272,Turkish,3.7,"Chinese, North Indian, Shawarma",100,60
+15273,Sindhura Eastcourt Tiffins & Meals,3.9,"South Indian, Desserts, Beverages",100,34
+15274,Fiza Restaurant,4.3,"North Indian, Mughlai, Chinese, Biryani",100,32
+15275,Hotel Sabzi,4.5,"North Indian, Chinese, Sichuan, South Indian, Beverages",100,16
+15276,Shree Ganesh Darshini,3.7,"South Indian, Desserts, Juices, Beverages",100,29
+15277,Hameedi Confectioner,4.5,Mithai,100,24
+15278,Starboy Pizza & Shakes,3.5,"Pizza, Italian, Desserts, Beverages",100,47
+15279,Mr. Faddy,4.3,"Roast Chicken, Burger, Fast Food, Beverages",350,52
+15280,Nizams Khana Ghar,4.1,"South Indian, Chinese, Street Food",350,29
+15281,Pizza And Burgers,4.0,"Fast Food, Pizza, Burger",350,49
+15282,Dar-Al- Mandi,4.1,"Arabian, North Indian, Kebab, Mandi",350,46
+15283,Dostea,4.3,"Beverages, Street Food, Shake, Sandwich, Tea",350,48
+15284,Nanking Express,3.4,"Chinese, Momos, Biryani",350,51
+15285,Mehfill-E-Sharwarma,3.4,"Shawarma, Fast Food",350,39
+15286,Havmor Ice Cream,4.1,"Ice Cream, Desserts",350,52
+15287,Saleem Ki Haleem By Hyderabad Spice,4.1,"Arabian, Biryani, Mughlai",350,31
+15288,Sri Gayathripuram Food Court,4.1,"Chinese, Biryani, North Indian, Seafood, Sichuan",350,38
+15289,Shalimar Pav Bhaji & Chaat,3.6,"Street Food, Sandwich",350,60
+15290,Mandi Delight Arabian Restaurant,4.0,"Mandi, Chinese, Mughlai, North Indian, Seafood",350,44
+15291,Chat Zone,4.0,"Maharashtrian, Street Food",100,46
+15292,Felfelah,4.1,"Fast Food, Beverages",100,55
+15293,99 Pancakes,4.2,"Pancake, Desserts, Bakery, Cafe, Beverages, Finger Food",100,41
+15294,Hashtag Biryani,3.9,"Biryani, Desserts",100,56
+15295,New Alams Biryani And Fast Food,3.6,"North Indian, Chinese, Street Food",100,21
+15296,Taj Mahal - Taj Mahal Hotel,4.3,"North Indian, South Indian, Chinese, Street Food, Fast Food, Beverages",100,31
+15297,Surabhi Grand,4.1,"Chinese, Mughlai, North Indian, Biryani, Ice Cream, Desserts, Beverages",100,45
+15298,Mughlai Dastarkhwan Multi Cuisine Restaurant,3.4,"Chinese, North Indian, Hyderabadi, Seafood, Mughlai, Biryani, Street Food, Fast Food",100,35
+15299,Sri Varalakshmi Pure Veg Tiffins,4.3,South Indian,100,36
+15300,Al Azeem Cafe,3.8,Hyderabadi,100,45
+15301,The Royal Palace,3.8,"North Indian, Chinese, Mughlai, Biryani, Seafood",100,31
+15302,Feel In Saudia Shawarma,4.2,Shawarma,100,26
+15303,Friends Chicken Hub,3.7,Tamil,150,50
+15304,FNP Cakes By Ferns N Petals,3.6,Bakery,150,44
+15305,Sanjos Donuts,4.2,Desserts,150,31
+15306,Angaara,3.8,"Chinese, North Indian, Seafood, Sichuan",150,38
+15307,Fishland,4.1,"North Indian, Chinese, Andhra, Rolls, Biryani",150,60
+15308,N Spicy Bite Fast Food,4.3,Chinese,150,45
+15309,Telangana Ruchulu,3.4,"Chinese, Andhra, Sichuan",150,60
+15310,Gappe Vappe By Almond House,4.3,"Street Food, Fast Food",150,49
+15311,Momos & Fast Food,3.6,"Momos, Fast Food",150,33
+15312,Traffic Mandi House,4.1,"Seafood, North Indian, South Indian",150,29
+15313,Tawakkal Bakery & Sweets,3.6,Mithai,150,39
+15314,Gullu Dadas Biryani,4.2,"Biryani, North Indian, Kebab, Desserts",150,27
+15315,Noodle House,4.0,"Chinese, Sichuan",150,35
+15316,Siri Food Court,3.8,"Chinese, Sichuan",150,42
+15317,Garden Street Kitchen,3.9,"North Indian, Chinese, Biryani, Beverages",150,30
+15318,Sri Darshini Pure Veg,4.0,"South Indian, Chinese",150,33
+15319,Hotel Megha City,4.4,"North Indian, Chinese, Mughlai, Biryani, Desserts, Beverages",150,36
+15320,Baker's Land,4.0,"Bakery, Fast Food, Pizza, Burger, Sandwich, Hot dogs, Chinese",150,49
+15321,Sip & Bite,3.9,"Shawarma, Wraps, Pizza, Burger, Fast Food, Desserts, Shake, Beverages",150,37
+15322,Gobblers Rolls & Bowls,3.7,"North Indian, Sandwich, Wraps, Rolls, Pasta, Momos, Shake, Beverages",150,61
+15323,New Falak Restaurant,4.0,"South Indian, Biryani",150,24
+15324,Chicken Shawarma Hut,4.2,"Rolls, Chinese, Shawarma",150,55
+15325,The Cafe Continental,4.1,"Fast Food, Pizza, Waffle, Pancake, Coffee, Beverages, Desserts, Burger",150,64
+15326,Forbes Cafe & Restaurant,3.7,"Chinese, Fast Food, Street Food, Pizza, Burger, Sandwich, Desserts, Beverages",150,40
+15327,Roll Call,4.3,"Fast Food, Rolls",100,49
+15328,Shawarma House,4.2,"Fast Food, Shawarma",100,53
+15329,Imran Restaurant,4.2,"Chinese, North Indian, Fast Food, Biryani, Kebab",100,33
+15330,Shero Home Food - Chettinad,4.1,"South Indian, Chettinad, Desserts",100,45
+15331,Chopsticks,3.9,"Chinese, Seafood, Thai, Sichuan",100,62
+15332,Moin Chakana,3.9,"South Indian, Hyderabadi",100,37
+15333,Spice 6 - Global Dining,4.2,"Lebanese, North Indian, Chinese, Sandwich, Kebab, Seafood, Desserts",100,52
+15334,Grill N Wrap,4.2,"Wraps, Shawarma, Fast Food, Beverages",100,23
+15335,Sudarshan Reddy Pure Ghee Sweets,4.5,"Mithai, Desserts",100,49
+15336,Perfect Pizza,3.6,"Pizza, Shake",100,68
+15337,Mayuri Bar & Restaurant,4.3,"North Indian, Biryani, Mughlai",100,49
+15338,Hotel Woodside,4.5,South Indian,100,30
+15339,Classic Ice Cream,4.2,Ice Cream,150,43
+15340,New Arman Hotel,4.4,"Biryani, Kerala",150,43
+15341,Al Ibrahim Hotel,3.6,"Biryani, Chinese, North Indian, Hyderabadi",150,38
+15342,Big Bucket Biryani,3.9,"Biryani, Chinese",150,41
+15343,Yaba Chinese Fast Food,4.3,Chinese,150,32
+15344,Salasar Santosh Dhaba,3.8,"North Indian, Chinese, Fast Food, Biryani",150,51
+15345,65 Corner Fast Food,4.1,Chinese,150,32
+15346,Al - Harmain Shawarma,4.4,Shawarma,150,31
+15347,Sind Bakery,4.1,"Bakery, Fast Food, Sandwich, Pizza, Burger, Desserts",150,56
+15348,Foodss Den,4.0,"Chinese, Biryani, Fast Food",150,41
+15349,Delhiwala Sweet House,4.1,Mithai,150,45
+15350,Secret Kitchen,4.3,"Chinese, Sichuan, Seafood, North Indian, Mughlai, Biryani, Street Food, Desserts",150,41
+15351,Dumont Creamery,4.3,"Desserts, Ice Cream, Shake",200,39
+15352,Best Belgian Waffle,4.3,"Waffle, Desserts, Beverages",200,41
+15353,Wahh Punjab,3.4,"North Indian, Biryani, Mughlai, Kebab",200,57
+15354,Good Lands Restaurant,4.2,"North Indian, Chinese, Seafood, Biryani",200,54
+15355,Sri Ganesh Fruit Juice,4.3,"Beverages, Juices, Shake, Chinese, Fast Food",200,52
+15356,Scoops Tiffin Centre,4.1,"Street Food, Fast Food, South Indian, Pizza",200,18
+15357,Mandi King Elite Arabian Restaurant,3.9,"Arabian, Mandi, Mughlai",200,62
+15358,De Cafe Studio,3.9,"Cafe, Fast Food, Desserts, Shake, Burger, Chinese, Coffee, Continental",200,32
+15359,Pizza House,3.3,"Pizza, Fast Food, Lebanese, Shake",200,72
+15360,Milk Shake Factory,4.3,"Shake, Coffee, Beverages, Burger, Sandwich, Fast Food",200,30
+15361,Yousufi Lassi And Restaurant,4.2,"Chinese, North Indian",200,30
+15362,Reliance Food Court,3.6,Chinese,200,65
+15363,Alex's Kitchen,4.2,"Chinese, Seafood, Beverages",250,39
+15364,Urban Dhaba,4.1,"Chinese, Seafood, North Indian, Shawarma, Biryani, Ice Cream, Shake, Beverages",250,45
+15365,The Pizza Hub,3.4,"Street Food, Fast Food, Pizza, Beverages, Shake, Sichuan",250,47
+15366,Lucky's Multi Cuisine Restaurant,3.8,"North Indian, Chinese, Mughlai, Biryani, Kebab, Seafood",250,44
+15367,Mughal's Bawarchi,3.5,"Biryani, North Indian, Mughlai, Seafood, Chinese, Sichuan, Mandi, Desserts",250,41
+15368,Hotel Al-Shafa,4.2,Biryani,250,64
+15369,Suprabath Tiffins,4.1,"South Indian, Juices",250,40
+15370,Straws The Cafe,3.9,"Cafe, Shake, Chinese, North Indian, Sandwich, Pizza, Fast Food, Desserts",250,50
+15371,Govinda's Restaurant,4.4,"North Indian, Continental, Pasta",250,45
+15372,Shrimmers,4.1,"Burger, Sandwich, Wraps, Street Food, Shake, Beverages",250,49
+15373,Grills Corner,3.8,"Lebanese, Fast Food, Pizza",250,37
+15374,Al Madina Chicken Haleem,3.6,Hyderabadi,250,39
+15375,O-Cakes,4.0,"Bakery, Desserts, Fast Food",100,30
+15376,Blue Sea Tea & Bakery,4.3,"Tea, Bakery",100,29
+15377,Crystal Bawarchi Restaurant,3.9,"North Indian, Mughlai, Chinese, Seafood, Biryani",100,55
+15378,Bakers Kitchen,3.5,"Chinese, Fast Food",100,41
+15379,The Joint,4.2,"Fast Food, Lebanese, Shawarma",100,52
+15380,Sri Raadhe Chills & Thrills,4.2,"Street Food, Fast Food, Chinese, Beverages, Desserts, Pizza",100,44
+15381,Punjabi Family Dhaba,4.0,"North Indian, Mughlai, Chinese, Biryani",100,42
+15382,Sauced Up,4.4,"Burger, Fast Food",100,48
+15383,Shri Santosh Family Dhaba,3.8,"Chinese, North Indian, Biryani, Beverages",100,49
+15384,Sri Raghavendra,4.2,South Indian,100,41
+15385,Amaravathi Restaurant,4.1,"North Indian, Chinese, Sichuan, Kebab, Biryani, Mughlai",100,48
+15386,Govind Gopal Hotel,3.7,"Chinese, Biryani",100,41
+15387,Mega Tasty N Spicy,4.1,"Biryani, Chinese, North Indian",150,55
+15388,Froops,4.3,Ice Cream,150,28
+15389,Shri Morya Home Foods Marathi Katta,4.2,"Maharashtrian, Fast Food, Street Food, Beverages",150,33
+15390,Sivaramareddy Ghee Sweets & Chat,4.3,"Mithai, Street Food, Fast Food",150,34
+15391,Badam And Kaju Ki Jali - The Imperial Sweet House,4.4,Mithai,150,38
+15392,Dine Hill,4.0,"North Indian, Chinese",150,46
+15393,Churrolto,4.5,"Italian, Pizza, Burger, Healthy Food, Desserts, Beverages",150,62
+15394,Iceberg Organic Icecreams,3.3,"Ice Cream, Bakery, Desserts",150,51
+15395,Shawarma House,3.7,Shawarma,150,47
+15396,New Balaji Santosh Dhaba,4.2,"North Indian, Chinese",150,37
+15397,Sahadeva Reddy Pure Ghee Sweets,4.4,"Mithai, Street Food, Fast Food",150,25
+15398,Cakesclub.Com,3.8,"Bakery, Desserts",150,54
+15399,Hotel Udupi Home,4.2,South Indian,100,44
+15400,Al Aqwan Bait Al Mandi,4.1,"Arabian, Kebab, Seafood, Mandi, Desserts",100,29
+15401,City Spark,4.2,"Chinese, North Indian, Fast Food, Seafood, Biryani, Mughlai",100,44
+15402,Delhi Chat House,4.0,"Pizza, Sandwich, Street Food, Juices, Shake, Desserts, Beverages",100,29
+15403,Big Spice Restaurant & Bar,4.2,"Beverages, South Indian, North Indian, Chinese, Mughlai, Sichuan, Biryani, Desserts",100,52
+15404,Sri Ruchulu,4.1,South Indian,100,36
+15405,Maa Santosh Dhaba Family Restaurant,4.2,"North Indian, Chinese, Biryani, Ice Cream, Beverages",100,58
+15406,Sri Andhra Pulav.Com,3.6,"Andhra, South Indian, Chinese, Biryani",100,55
+15407,Tabish Restaurant,3.6,"Chinese, Mughlai, Kebab, Shawarma",100,32
+15408,Sri Balaji Ramsukh Family Dhaba,4.2,"North Indian, Biryani, Chinese, Desserts, Beverages",100,39
+15409,Purna’s Kitchen,3.8,"North Indian, Chinese, Mughlai, Biryani, South Indian",100,47
+15410,Balaji Mahesh Mithai Bhandar,4.3,"Mithai, Street Food",100,39
+15411,Fanooz Restaurant & Banquet,4.0,"Hyderabadi, Mughlai, Biryani",300,43
+15412,Annapurna Mess,3.8,"Hyderabadi, Chinese",300,36
+15413,The Arabian Mandi And Biryani House,3.5,"Arabian, North Indian, Mandi, Chinese, Biryani",300,56
+15414,Jalebiwala,4.5,"Street Food, Desserts",300,32
+15415,Sri Jyothi Raghavendra Udupi Veg,4.0,"North Indian, South Indian",300,29
+15416,Classico Italiano,4.1,"Pasta, Fast Food, Beverages, Juices, Shake",300,37
+15417,Spice Leaf Restaurant,3.7,"Biryani, North Indian, Chinese, Seafood, Mughlai",300,45
+15418,Sri Raghavendra Tiffins,4.0,"South Indian, Chinese",300,50
+15419,Sri Surya Tiffins,4.0,"North Indian, Chinese, South Indian, Street Food",300,39
+15420,Parampara - Flavours Of India,3.9,"North Indian, Chinese, Continental, Fast Food, Desserts, Beverages",300,32
+15421,Alfa MadrEat,4.2,"Pizza, Burger, Fast Food, Beverages",300,71
+15422,Butta Biryani,3.6,"Biryani, South Indian",300,46
+15423,Momo Street,3.7,"Momos, Chinese, Sandwich, Burger, Fast Food, Shake",200,42
+15424,Wahh Chaap & More,4.1,"Wraps, Momos, North Indian",200,43
+15425,Cupcake Bliss Cakes & Desserts,4.1,"Bakery, Desserts, Ice Cream",200,38
+15426,Veerji Ka Dhaba,3.9,"North Indian, Chinese, Sichuan",200,42
+15427,VR Raghavendra Tiffins,4.1,South Indian,200,43
+15428,Fabelle Chocolates,4.0,"Bakery, Desserts, Beverages, Ice Cream, Juices, Bengali",200,35
+15429,Aroha Restaurant,3.5,"North Indian, Chinese",200,43
+15430,Taj Mahal Hotel,4.3,"South Indian, North Indian, Chinese, Desserts, Beverages",200,40
+15431,Fruitfull,3.9,Healthy Food,200,26
+15432,Harsh Chat Bhandar,4.2,"Street Food, Chinese",200,45
+15433,New Delhi Mithaiwala,4.1,"Mithai, Street Food",200,42
+15434,Qvinch,3.7,"Fast Food, Juices, Shake, Beverages, Salad",200,50
+15435,Haji Ali Fresh Fruit Juices,4.1,"Beverages, Fast Food, Pizza",200,62
+15436,The Waffle Co,4.0,"Desserts, Waffle, Beverages, Pancake",200,55
+15437,Fire & Ice Mandi Restaurent,4.2,"Arabian, Mughlai, Hyderabadi, Mandi",200,51
+15438,Hotel Sindhura East Court,4.1,"North Indian, Chinese, Biryani, Kebab, Mughlai, Seafood, Ice Cream, Beverages",200,42
+15439,Five Star,3.9,"Fast Food, Burger, Rolls",200,28
+15440,The Sweet Bites,3.9,"Chinese, Sandwich, Burger, Pizza, Fast Food, Bakery",200,46
+15441,Special Cakes,3.9,"Bakery, Desserts",200,36
+15442,Arabian Knight's Marhaba,4.1,"North Indian, Chinese, Seafood, Mandi, Mughlai, Biryani, Desserts, Beverages",200,43
+15443,Grabz,4.1,Fast Food,200,44
+15444,"Jaipur's Jalpoori - Chaats ""n"" More",3.3,"Street Food, Sandwich, Beverages, Fast Food, Shake",200,43
+15445,TCS The Cake Story,3.8,Bakery,200,43
+15446,Tashifa Home Make Foods,3.3,"North Indian, Chinese, Fast Food, Street Food, Beverages",200,67
+15447,The Kitchen,3.4,"Fast Food, Biryani, Ice Cream, Desserts, Beverages",200,58
+15448,Mataam AL Jazirah,4.3,"Arabian, Biryani, Mandi, Mughlai, Seafood, Desserts",200,44
+15449,Sahadeva Reddy's Juice Express,4.2,"Juices, Healthy Food",200,35
+15450,Al Taza,4.3,"Shawarma, Juices, Shake, Beverages",200,35
+15451,Zam Zam Arabian Mandi,3.6,"Arabian, Desserts, Beverages",200,37
+15452,Hotel Sanman,4.3,"South Indian, Chinese, North Indian",200,44
+15453,Golden Dragon,4.3,"Chinese, North Indian, Mughlai, Biryani, Fast Food",200,57
+15454,MGM Bakery,4.4,"Bakery, Fast Food, Pizza",200,45
+15455,IGP Cakes,3.8,"Bakery, Desserts, Mithai",200,40
+15456,Tara Sweets & Chat,4.1,"North Indian, Chinese, Biryani, Pizza, Fast Food, Street Food, Desserts, Beverages",200,50
+15457,Asian Treat,3.9,"Korean, Japanese, Thai, Burmese, Sushi, Nepalese, Singaporean, Indonesian",200,68
+15458,Lo! - Low Carb And Keto Foods,4.3,"Healthy Food, North Indian, Sandwich",200,45
+15459,Salasar Chat And Tiffins Center,4.4,"Street Food, South Indian",100,23
+15460,Seeta Juice Center,4.0,"Ice Cream, Juices, Shake, Healthy Food",100,38
+15461,PVR Café,3.9,"Fast Food, Momos, Beverages",100,40
+15462,Anupama Hotel Veg & Non Veg,4.1,"Hyderabadi, Biryani",100,35
+15463,Balaji Jai Narayan Mithai Bhandar,4.0,"Mithai, Street Food, Fast Food, North Indian, Gujarati, Desserts, Beverages",100,52
+15464,Parathawala,4.1,North Indian,100,28
+15465,Shraddha Temptations,4.2,"Bakery, Seafood, Fast Food, Street Food, Chinese, South Indian, Desserts, Beverages",100,51
+15466,Indari,4.0,"South Indian, Andhra, Street Food, Biryani",100,57
+15467,Kholani's,4.3,"North Indian, Mughlai, Chinese, Seafood, Biryani, Rolls, Desserts, Beverages",100,30
+15468,Tea Time And Food Club,3.9,"Shawarma, Burger, Pizza, Wraps, Fast Food, Street Food, Shake, Beverages",100,29
+15469,Rolls On Wheels,4.0,"Rolls, Shawarma, Fast Food, Beverages",100,53
+15470,Kadir Nurman - Bonafide Shawarma,4.2,Shawarma,100,46
+15471,Happy Bakers,4.5,"Bakery, Fast Food",200,42
+15472,Calkata Sweet & Chat,4.0,"Mithai, Street Food",200,46
+15473,Hotel Sweekar,4.3,"South Indian, Beverages",200,23
+15474,Cake D'licious,3.9,"Bakery, Desserts",200,43
+15475,House Of Wraps,3.9,"Fast Food, Ice Cream, Desserts, Wraps, Pizza, Beverages, Shake",200,44
+15476,Taaza Tiffins,4.2,"South Indian, Beverages",200,31
+15477,Graduate's Arabian Mandi,4.1,"Arabian, Mandi",200,46
+15478,Indulge Ice Cream By Almond House,4.0,"Ice Cream, Desserts",200,43
+15479,Ishaan Pizza Zone,4.2,"Fast Food, Street Food, Pizza, Chinese, Paan",200,31
+15480,Shanbhag's Chinese Food Court,4.0,"North Indian, Chinese, Seafood",200,18
+15481,Thickshakes,4.1,Beverages,200,45
+15482,Aamantran Pure Veg,4.2,"North Indian, Chinese, Salad, Continental, Desserts, Beverages",200,37
+15483,Grand Restaurant,3.3,"Biryani, Chinese, Mughlai, North Indian, Seafood",200,31
+15484,Spicy Dhaba,4.2,"North Indian, Chinese, Biryani",200,21
+15485,Hi 5 Snack World,4.0,"Pizza, Burger, Sandwich, Momos, Waffle, Ice Cream, Desserts, Shake",200,23
+15486,Protein Chef,4.1,"Healthy Food, North Indian, Sandwich, Rolls",200,51
+15487,Srinivasa Bakers,4.3,"Bakery, Fast Food, Chinese, Burger, Pizza, Rolls, Sichuan",200,52
+15488,Royal Mandi Beef,4.4,"Mandi, Biryani",200,54
+15489,Aladdin Arabian Family Restaurant,3.7,"Arabian, Mandi, North Indian",200,32
+15490,Euro Bakers,3.6,"Bakery, Fast Food",200,64
+15491,Salt & Pepper,4.1,"North Indian, Chinese, Continental, Seafood, Mughlai, Biryani, Bar Food, Beverages",200,53
+15492,Apoorva Telugu Delicacies,4.2,South Indian,200,55
+15493,Veg Express Dhaba,3.9,"North Indian, Chinese, Fast Food, Mithai, Sichuan",200,64
+15494,Sai Brundavan Pure Veg,4.3,"South Indian, North Indian, Chinese",200,47
+15495,Swathi Tiffins,4.4,South Indian,100,38
+15496,Central Bawarchi,3.4,"Chinese, North Indian, Biryani, Sichuan",100,45
+15497,Wholesale Bakery,4.0,"Bakery, Desserts, Fast Food, Burger, Shawarma",100,39
+15498,1989 Milkshakes,4.2,"Shake, Coffee, Beverages, Fast Food, Pizza, Pasta, Desserts",100,37
+15499,Roastery Coffee House,4.3,"Cafe, American, Continental, Italian, Coffee, Beverages, Pizza, Burger",100,75
+15500,Telugu Ruchi,4.1,"South Indian, Street Food",100,58
+15501,Shanbhag Hotel,4.2,"South Indian, North Indian, Chinese, Desserts, Beverages",100,47
+15502,Dubai Fried Chicken & Mutton,4.2,"Fast Food, Burger",100,39
+15503,Samtrupthi Foods,4.0,"Andhra, South Indian, North Indian, Odia",100,37
+15504,Istanbul Doner,3.4,"Shawarma, Fast Food",100,33
+15505,Telangana Inti Ruchulu,4.0,"Biryani, South Indian, Beverages, Andhra",100,41
+15506,The Hot Bowl,4.0,Chinese,100,31
+15507,Cookie Man,3.7,"Bakery, Desserts",100,57
+15508,The Big Noodles,3.9,Chinese,100,49
+15509,The Funnel Hill Creamery,4.1,"Pizza, Burger, Fast Food, Seafood, Sandwich, Pasta, Continental, Desserts",100,51
+15510,Pranav Dhaba,4.2,"North Indian, Chinese, Biryani",100,27
+15511,Kekiz Cake Shop,3.6,"Bakery, Desserts, Fast Food",100,39
+15512,Balaji Santhosh Dhaba,4.1,"Chinese, North Indian, Biryani",100,38
+15513,Sams Kitchen,3.8,"North Indian, Biryani, Chinese, Street Food",100,40
+15514,Ciro's Pizzeria,4.0,"Continental, Pizza, Italian, Sandwich, Fast Food",100,53
+15515,Pralines & Cream,4.2,"Ice Cream, Desserts, Coffee",100,42
+15516,Angaara Kababs On Charcoal,3.5,"Kebab, North Indian, Mughlai, Chinese, Seafood, Biryani",100,35
+15517,New Babar Bakery,4.1,"Fast Food, Bakery, Desserts",100,20
+15518,Farm Bowl By Urbankisaan,4.1,"Salad, Healthy Food",100,52
+15519,Oh My Shawarma,3.9,"Chinese, Shawarma, North Indian, Sandwich",150,43
+15520,The Dessert Zone,4.0,"Desserts, Shake, Ice Cream, Bakery, Beverages",150,39
+15521,Mehraab Restaurant,4.3,"Biryani, North Indian",150,45
+15522,"Gianis - Ice Cream, Shakes & Sundaes",4.3,"Ice Cream, Desserts",150,35
+15523,Muddapappu Avakai.com,3.7,South Indian,150,45
+15524,Favourite Shawarma,3.4,"Shawarma, Burger, Fast Food",150,51
+15525,Lalaji Dilli Wale,4.0,"North Indian, Fast Food, Street Food, Beverages",150,55
+15526,A Balaji Santosh Dhaba,4.1,"North Indian, Biryani, Chinese",150,45
+15527,Green Park,4.2,"North Indian, Mughlai, Chinese, South Indian, Desserts",150,61
+15528,The Lassi World,3.4,"Beverages, Fast Food, Shake, Burger, Coffee",150,37
+15529,11 Spices Multi Cusine Restaurant,3.5,"Biryani, Chinese, Arabian, Afghan, Mandi, Sichuan",150,49
+15530,Hotel Shubham Prestige,4.2,"Biryani, North Indian, Chinese, South Indian, Ice Cream, Beverages",150,44
+15531,Shree Lalla Dhaba,4.0,"North Indian, Biryani, Chinese",200,32
+15532,Zam Zam Restaurant,3.8,"North Indian, Mughlai, Chinese, Seafood, Biryani",200,51
+15533,Saudagar Kalyani Biryani And Tahari,4.4,Biryani,200,31
+15534,Geetha Gari Vantalu,4.0,Andhra,200,42
+15535,Viyaala Vaari Vindhu,3.8,"South Indian, North Indian, Chinese, Andhra, Seafood, Biryani",200,42
+15536,Gulzar Sweets,4.5,"Mithai, Street Food",200,16
+15537,Savera Hotel,4.2,North Indian,200,32
+15538,Kings Kunafa,4.4,Desserts,200,54
+15539,Sri Sweets & Savories,3.9,Mithai,200,43
+15540,Jalebiwalas Mithai Bhandar,3.8,"Mithai, Street Food, Desserts",200,22
+15541,Santosh Dhaba,3.6,"North Indian, Chinese, Italian, Fast Food, Desserts",200,42
+15542,Labonel Fine Baking,4.5,"Bakery, Desserts",200,42
+15543,Moghal Restaurant,3.5,"South Indian, Shawarma, Seafood",250,35
+15544,Ganesh Mithai Bhandar,4.0,"Mithai, Street Food",250,37
+15545,Blend Healthy Combination,4.1,"Beverages, Shake, Coffee",250,42
+15546,Shahenshah Mandi,3.9,"North Indian, Seafood, Mandi, Shake",250,37
+15547,Shahi Zaiqa,3.6,Hyderabadi,250,38
+15548,Bharpur Multicuisine Restaurant,3.9,"South Indian, North Indian, Biryani, Mughlai, Seafood, Desserts, Shake, Beverages",250,46
+15549,Seasons Xprs,4.1,"Pizza, Fast Food",250,57
+15550,Wack Waffles & Brownies,3.4,"Waffle, Desserts, Beverages",250,39
+15551,New Singh's Veg Restaurant,4.1,"North Indian, Chinese, Biryani, Beverages",250,55
+15552,Zouq,4.3,"Salad, Turkish, Lebanese, Kebab, Middle Eastern, Parsi, Wraps, Sandwich",250,63
+15553,A2 Fast Food,3.9,"Chinese, North Indian",250,39
+15554,Flying Spaghetti Monster,4.3,"Italian, Pasta, Pizza, Continental, Desserts",250,76
+15555,Fire Kitchens,3.7,"Chinese, Biryani, North Indian, Kebab",150,58
+15556,Cream N Shakes,3.0,"Beverages, Shake, Sandwich, Momos",150,54
+15557,The Kulfi & Falooda Project,3.4,"Ice Cream, Desserts",150,55
+15558,NR's Anand Tiffins,4.3,"South Indian, Beverages",150,43
+15559,Persis Cafe,4.1,"Bakery, Street Food",150,48
+15560,Bhagyalakshmi Dhaba,4.3,"North Indian, Chinese, Biryani, Beverages",150,25
+15561,Cinderella Bakery,4.0,"Bakery, Fast Food, Desserts, Street Food",150,49
+15562,V Cafe- Meals By PVR,3.8,"Burger, Sandwich, Fast Food",150,52
+15563,Black Pearl - Hotel Central Park,3.9,"North Indian, Chinese, Mughlai, Seafood, Kebab, Biryani, Desserts, Beverages",150,27
+15564,Baklava King,3.9,"Desserts, Middle Eastern",150,61
+15565,Burger It Up,3.9,"Burger, American, Fast Food, Desserts, Shake, Beverages",150,44
+15566,Art Of Biryani,4.1,"Biryani, North Indian, Kebab, Mughlai, Desserts",150,55

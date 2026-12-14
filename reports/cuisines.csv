@@ -1,0 +1,146 @@
+cuisine,listings,rated,mean_rating
+North Indian,3960,3017,3.295
+Chinese,2733,2182,3.282
+Fast Food,1986,1563,3.257
+Mughlai,994,794,3.271
+Italian,764,726,3.748
+Bakery,744,535,3.393
+Continental,736,699,3.705
+Cafe,703,634,3.683
+Desserts,653,543,3.582
+South Indian,636,485,3.239
+Street Food,562,403,3.286
+American,390,380,3.758
+Pizza,381,328,3.394
+Mithai,380,251,3.139
+Burger,251,239,3.697
+Thai,234,229,3.74
+Asian,233,228,3.899
+Beverages,228,176,3.541
+Ice Cream,226,169,3.454
+Mexican,181,174,3.873
+Biryani,177,126,3.4
+Seafood,174,171,3.93
+Healthy Food,150,137,3.374
+European,148,146,3.964
+Japanese,135,134,3.825
+Finger Food,114,106,3.524
+Raw Meats,114,80,3.067
+Mediterranean,112,110,4.02
+Salad,93,91,3.235
+Sushi,75,75,3.973
+Indian,70,66,4.156
+Lebanese,69,65,3.645
+Steak,62,62,3.985
+Sandwich,53,53,4.066
+Tea,48,37,3.657
+Tibetan,44,30,3.377
+Breakfast,41,41,3.966
+Bar Food,39,37,4.146
+BBQ,33,32,4.025
+Bengali,29,25,3.488
+French,29,28,4.0
+Juices,29,23,3.774
+Arabian,28,25,3.792
+Brazilian,28,23,4.343
+Hyderabadi,26,25,3.656
+Southern,24,24,4.129
+Kerala,23,21,3.81
+Vegetarian,23,23,4.074
+Malaysian,22,22,3.764
+Middle Eastern,22,21,3.943
+Grill,21,21,4.057
+International,21,21,4.248
+Korean,21,20,3.835
+Rajasthani,21,18,3.711
+Vietnamese,21,21,3.924
+Goan,20,20,3.97
+Kashmiri,20,17,3.453
+Coffee and Tea,19,19,3.795
+Tapas,19,19,4.132
+Tex-Mex,19,19,3.884
+British,16,16,4.112
+Modern Indian,16,16,4.281
+Spanish,16,16,4.081
+Greek,15,14,3.957
+Turkish,15,14,3.779
+Afghani,14,8,3.45
+Indonesian,14,14,4.286
+Lucknowi,13,9,3.444
+Pakistani,12,11,4.045
+Awadhi,11,5,3.46
+Chettinad,11,11,3.673
+Gujarati,11,10,3.69
+Latin American,11,11,4.064
+Modern Australian,11,11,3.527
+Andhra,10,10,3.87
+Burmese,10,10,4.05
+Cajun,10,10,4.2
+Filipino,10,10,4.34
+German,10,10,3.97
+Kebab,10,10,4.38
+Maharashtrian,10,10,3.57
+Western,10,10,4.14
+Contemporary,9,9,4.289
+Nepalese,9,4,3.725
+North Eastern,9,5,3.76
+African,8,7,4.029
+Hawaiian,8,8,4.412
+Naga,8,8,3.475
+Parsi,8,8,4.1
+Turkish Pizza,8,8,4.325
+Caribbean,7,7,4.271
+Portuguese,7,6,3.917
+Southwestern,7,7,4.186
+Bihari,6,6,3.65
+Curry,6,6,4.4
+Diner,6,6,3.867
+Kiwi,6,6,4.3
+South African,6,6,4.333
+Australian,5,5,3.78
+Moroccan,5,3,2.7
+Sri Lankan,5,5,3.58
+Assamese,4,3,3.2
+Charcoal Grill,4,4,4.175
+Fusion,4,4,3.575
+Mangalorean,4,4,3.725
+Patisserie,4,4,4.025
+Restaurant Cafe,4,4,4.025
+Singaporean,4,4,3.175
+World Cuisine,4,4,4.3
+Armenian,3,1,3.9
+Deli,3,3,4.2
+Dim Sum,3,3,4.467
+Iranian,3,3,4.067
+Scottish,3,3,4.333
+Sunda,3,3,4.9
+Argentine,2,2,4.3
+Asian Fusion,2,2,3.85
+Belgian,2,2,4.05
+Cantonese,2,2,3.85
+Cuban,2,2,4.15
+Drinks Only,2,1,3.5
+Izgara,2,2,4.35
+New American,2,2,4.1
+Oriya,2,2,3.25
+Persian,2,1,4.6
+Pub Food,2,2,3.95
+Ramen,2,2,4.5
+South American,2,2,3.5
+Taiwanese,2,2,4.65
+Teriyaki,2,2,4.3
+Bubble Tea,1,1,4.4
+Bí_rek,1,1,4.7
+Canadian,1,1,3.0
+Cuisine Varies,1,0,
+Durban,1,1,4.3
+Dí_ner,1,1,4.4
+Fish and Chips,1,1,4.3
+Gourmet Fast Food,1,1,4.3
+Irish,1,1,4.3
+Malay,1,1,3.0
+Malwani,1,1,3.5
+Mineira,1,0,
+Peranakan,1,1,4.0
+Peruvian,1,1,3.6
+Soul Food,1,1,3.6

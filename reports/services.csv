@@ -1,0 +1,200 @@
+city,delivery,booking,listings,rated,mean_rating
+New Delhi,False,False,3544,2200,3.215
+New Delhi,True,False,1214,1162,3.311
+Noida,False,False,652,307,3.114
+Gurgaon,False,False,559,347,3.185
+New Delhi,False,True,440,412,3.527
+Gurgaon,True,False,355,342,3.339
+Noida,True,False,316,287,3.159
+New Delhi,True,True,275,274,3.554
+Faridabad,False,False,204,109,3.084
+Gurgaon,False,True,134,131,3.5
+Gurgaon,True,True,70,70,3.696
+Noida,False,True,64,54,3.252
+Noida,True,True,48,48,3.352
+Faridabad,True,False,32,32,3.163
+Amritsar,False,False,21,21,3.686
+Bhubaneshwar,False,False,21,21,3.981
+Guwahati,False,False,21,21,4.19
+Lucknow,False,False,21,21,4.195
+Agra,False,False,20,20,3.965
+Albany,False,False,20,20,3.555
+Allahabad,False,False,20,20,3.395
+Ankara,False,False,20,20,4.305
+Athens,False,False,20,20,4.2
+Auckland,False,False,20,20,4.275
+Augusta,False,False,20,20,4.13
+Aurangabad,False,False,20,20,3.375
+Bhopal,False,False,20,20,3.95
+Boise,False,False,20,20,4.26
+Brasília,False,False,20,19,3.679
+Cedar Rapids/Iowa City,False,False,20,20,4.165
+Colombo,False,False,20,20,3.87
+Columbus,False,False,20,20,4.03
+Dalton,False,False,20,20,4.11
+Davenport,False,False,20,18,4.128
+Dehradun,False,False,20,20,4.05
+Des Moines,False,False,20,20,4.235
+Dubuque,False,False,20,20,3.535
+Gainesville,False,False,20,20,4.035
+Goa,False,False,20,20,4.245
+Indore,False,False,20,20,3.97
+Kanpur,False,False,20,20,3.815
+Ludhiana,False,False,20,20,3.98
+Macon,False,False,20,20,4.115
+Mangalore,False,False,20,20,3.745
+Mysore,False,False,20,20,3.695
+Nashik,False,False,20,20,3.52
+Orlando,False,False,20,20,4.475
+Patna,False,False,20,20,3.455
+Pensacola,False,False,20,20,4.2
+Pocatello,False,False,20,19,3.668
+Pretoria,False,False,20,20,4.19
+Puducherry,False,False,20,20,3.73
+Ranchi,False,False,20,20,3.455
+Rest of Hawaii,False,False,20,20,4.41
+Rio de Janeiro,False,False,20,19,4.489
+Savannah,False,False,20,20,4.155
+Singapore,False,False,20,20,3.575
+Sioux City,False,False,20,20,3.765
+Surat,False,False,20,20,3.935
+São Paulo,False,False,20,17,4.153
+Tampa Bay,False,False,20,20,4.41
+Vadodara,False,False,20,20,4.025
+Valdosta,False,False,20,20,3.715
+Varanasi,False,False,20,20,3.51
+Vizag,False,False,20,20,4.005
+Waterloo,False,False,20,20,3.65
+Wellington City,False,False,20,20,4.25
+Cape Town,False,False,19,19,4.116
+Doha,False,False,19,19,4.026
+Birmingham,False,False,18,17,3.865
+Edinburgh,False,False,18,18,4.078
+Manchester,False,False,18,18,4.022
+Jakarta,False,False,16,16,4.356
+Kochi,False,False,15,15,4.06
+London,False,False,14,14,4.536
+İstanbul,False,False,14,14,4.293
+Coimbatore,False,False,13,13,4.146
+Ghaziabad,False,False,13,11,3.1
+Chandigarh,False,False,12,12,4.067
+Faridabad,False,True,12,8,3.1
+Ahmedabad,True,False,11,11,4.209
+Chennai,True,True,11,11,4.318
+Sandton,False,False,11,11,4.3
+Sharjah,True,False,11,11,4.009
+Ahmedabad,False,False,10,10,4.11
+Bangalore,False,False,10,10,4.43
+Jaipur,False,False,10,10,3.99
+Jaipur,True,False,10,10,4.27
+Nagpur,False,False,10,10,4.04
+Nagpur,True,False,10,10,3.89
+Ghaziabad,True,False,9,9,3.367
+Pune,False,True,9,9,4.178
+Sharjah,False,False,9,9,4.056
+Dubai,False,True,8,8,4.6
+Mumbai,False,False,8,8,4.225
+Abu Dhabi,False,False,7,7,4.371
+Abu Dhabi,True,False,7,7,4.1
+Coimbatore,True,False,7,7,4.114
+Chandigarh,True,False,6,6,4.017
+Dubai,False,False,6,6,4.217
+Hyderabad,False,True,6,6,4.1
+Kolkata,False,False,6,6,4.517
+Kolkata,False,True,6,6,4.033
+London,False,True,6,6,4.533
+Chennai,False,False,5,5,4.52
+Hyderabad,False,False,5,5,4.7
+Johannesburg,False,False,5,5,4.2
+Kochi,True,False,5,5,4.14
+Kolkata,True,False,5,5,4.16
+Mumbai,False,True,5,5,3.76
+Abu Dhabi,True,True,4,4,4.275
+Bangalore,True,False,4,4,4.375
+Dubai,True,True,4,4,4.275
+Hyderabad,True,True,4,4,4.35
+Mumbai,True,True,4,4,4.125
+Pune,False,False,4,4,4.4
+Pune,True,True,4,4,4.1
+Bangalore,False,True,3,3,4.133
+Bangalore,True,True,3,3,4.433
+Faridabad,True,True,3,2,3.2
+Hyderabad,True,False,3,3,4.233
+Kolkata,True,True,3,3,4.333
+Mumbai,True,False,3,3,4.2
+Pasay City,False,True,3,3,4.367
+Pune,True,False,3,3,4.267
+Taguig City,False,True,3,3,4.533
+Abu Dhabi,False,True,2,2,4.8
+Birmingham,False,True,2,2,3.95
+Bogor,False,False,2,2,3.85
+Chennai,False,True,2,2,4.1
+Chennai,True,False,2,2,4.0
+Dubai,True,False,2,2,4.1
+Edinburgh,False,True,2,2,4.2
+Ghaziabad,False,True,2,2,2.55
+Hepburn Springs,False,False,2,2,3.8
+Inner City,False,False,2,2,4.9
+Makati City,False,True,2,2,4.65
+Manchester,False,True,2,2,4.25
+Mandaluyong City,False,False,2,2,4.65
+Mandaluyong City,False,True,2,2,4.6
+Pasig City,False,True,2,2,4.5
+Santa Rosa,False,False,2,2,3.8
+Tangerang,False,False,2,2,4.3
+Armidale,False,False,1,1,3.5
+Balingup,False,False,1,1,3.2
+Bandung,False,False,1,1,4.2
+Beechworth,False,False,1,1,4.6
+Cape Town,False,True,1,1,4.0
+Chatham-Kent,False,False,1,1,3.7
+Clatskanie,False,False,1,1,4.3
+Cochrane,False,False,1,1,3.1
+Consort,False,False,1,1,3.0
+Dicky Beach,False,False,1,1,3.6
+Doha,False,True,1,1,4.7
+East Ballina,False,False,1,1,4.1
+Fernley,False,False,1,1,3.7
+Flaxton,False,False,1,1,3.5
+Forrest,False,False,1,1,3.7
+Ghaziabad,True,True,1,1,1.8
+Huskisson,False,False,1,1,4.1
+Inverloch,False,False,1,1,3.7
+Johannesburg,False,True,1,1,4.2
+Lakes Entrance,False,False,1,1,3.8
+Lakeview,False,False,1,1,3.6
+Lincoln,False,False,1,1,4.5
+Lorn,False,False,1,1,3.6
+Macedon,False,False,1,1,3.5
+Mayfield,False,False,1,1,2.9
+Mc Millan,False,False,1,1,2.4
+Middleton Beach,False,False,1,1,3.8
+Miller,False,False,1,1,3.4
+Mohali,True,False,1,1,4.3
+Monroe,False,False,1,1,3.6
+Montville,False,False,1,1,2.4
+Ojo Caliente,False,False,1,1,3.6
+Palm Cove,False,False,1,1,4.4
+Panchkula,False,False,1,1,4.2
+Pasig City,False,False,1,1,4.9
+Paynesville,False,False,1,1,2.6
+Penola,False,False,1,1,3.4
+Phillip Island,False,False,1,1,3.7
+Potrero,False,False,1,1,3.3
+Princeton,False,False,1,1,4.0
+Quezon City,False,False,1,1,4.8
+Randburg,False,False,1,1,4.3
+San Juan City,False,False,1,1,4.3
+San Juan City,False,True,1,1,4.2
+Secunderabad,False,True,1,1,4.6
+Secunderabad,True,True,1,1,4.4
+Tagaytay City,False,True,1,1,4.5
+Taguig City,False,False,1,1,4.5
+Tanunda,False,False,1,1,4.4
+Trentham East,False,False,1,1,4.1
+Vernonia,False,False,1,1,4.3
+Victor Harbor,False,False,1,1,3.6
+Vineland Station,False,False,1,1,4.3
+Weirton,False,False,1,1,3.9
+Winchester Bay,False,False,1,1,3.2
+Yorkton,False,False,1,1,3.3

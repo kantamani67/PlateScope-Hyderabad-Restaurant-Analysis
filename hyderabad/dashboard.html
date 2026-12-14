@@ -1,0 +1,90 @@
+.hero{background:#29213e;color:white;position:relative;overflow:hidden;padding:28px 0 32px}
+.hero p{color:#e5ddf5;max-width:61%}.hero .eyebrow{color:#ffad80}.hero h1{font-size:46px;margin:7px 0}
+.hero svg{width:36%;max-width:400px;position:absolute;right:4%;bottom:0}
+.top a{color:white;text-decoration:none;border:1px solid #706881;padding:8px 12px;border-radius:8px;font-size:13px}
+#tools{margin:18px 0 0}#tools input{width:100%;margin-top:5px}
+#tools label:first-child{flex:1.6}.metric{font-size:13px}.metrics strong{font-size:29px}
+#quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.bar span{width:40%}#table{margin-top:15px}td:nth-child(2){max-width:320px;white-space:normal}
+thead th button{background:none;border:none;padding:0}
+#reviewNote{display:none}.row h2{margin:0}.method{line-height:1.8}
+@media(max-width:650px){.hero h1{font-size:33px}.hero svg{width:34%;right:-4%}.hero p{font-size:13px;max-width:72%}.hero{padding:17px 0}.top a{font-size:12px;padding:7px}.brand{font-size:19px}.top{gap:7px}#tools label:first-child{flex-basis:100%}.metrics strong{font-size:23px}nav{gap:16px}nav button{font-size:12px}.metric{font-size:12px}}
+</style>
+<header><div class="top"><svg width="33" height="33" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#ff8052"/><path d="M10 17v8m8-15v15m8-11v11" stroke="#251c35" stroke-width="4" stroke-linecap="round"/></svg><div class="brand">PlateScope</div><span>Zomato restaurant analysis</span><a class="push" href="global.html">Global dashboard ↗</a><button id="theme" aria-label="Toggle dark mode">☾</button></div>
+<nav><button class="active">Overview</button><button>Explorer</button><button>Reviews</button><button>Sources</button></nav></header>
+<div class="hero"><main style="padding-bottom:0;position:relative"><div class="eyebrow">India &nbsp; / &nbsp; Telangana</div><h1>Hyderabad</h1><p id="lead">Explore 900 restaurant listings by cuisine, price for one and estimated delivery time.</p>
+<svg viewBox="0 0 400 160" aria-hidden="true" style="bottom:-32px">
+<defs><g id="tower" fill="#9a87c2" stroke="#302746" stroke-width="2"><path d="M-10 156L-7 47Q-21 35 0 19Q21 35 7 47L10 156Z"/><path d="M0 19V6M-11 45H11M-12 65H12M-13 70H13M-13 94H13M-14 99H14M-4 48V63M4 48V63M-4 73V91M4 73V91"/></g></defs>
+<circle cx="208" cy="112" r="95" fill="#f38557"/><path d="M5 138H46V117L68 105L90 117V138H342V123H388" fill="none" stroke="#73628d" stroke-width="2"/>
+<g fill="#ffddae"><circle cx="71" cy="60" r="2"/><circle cx="110" cy="25" r="2"/><circle cx="326" cy="48" r="2"/><path d="M324 12l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+<path d="M144 160V64H272V160H243V131Q243 112 208 96Q173 112 173 131V160Z" fill="#594879" stroke="#302746" stroke-width="2"/>
+<path d="M150 78H268M150 85H268M159 66H257" stroke="#baa4da" stroke-width="3"/>
+<circle cx="208" cy="85" r="9" fill="#fbe1b4" stroke="#302746" stroke-width="3"/><path d="M208 79V85L213 87" stroke="#302746" stroke-width="2" fill="none"/>
+<use href="#tower" x="147"/><use href="#tower" x="269"/></svg></main></div>
+<main>
+<div id="tools" class="filter"><label>Restaurant<input type="search" id="q" placeholder="Search by name"></label><label id="kind">Cuisine<select id="c"><option value="">All cuisines</option></select></label><label>Min. rating<select id="r"><option value="0">Any rating</option><option>3.5</option><option>4</option><option>4.2</option><option>4.5</option></select></label><label id="price">Budget for one<select id="b"><option value="999">Any budget</option></select></label><label id="speed">Delivery estimate<select id="m"><option value="999">Any time</option></select></label><button id="clear">Reset</button></div>
+<div id="quick"><button id="bir">Biryani</button><button id="deal">4+ stars · ≤ ₹200 · ≤ 30 min</button><button class="primary push" id="export">Export CSV ↓</button></div>
+<div class="metrics"></div><div id="body"></div>
+<footer>Historical Zomato samples · Prices and delivery times may have changed. <a href="#sources" onclick="go(3)">Data &amp; limitations</a></footer>
+</main>
+<script>
+const data=HYD_DATA,reviews=REVIEW_DATA,$=s=>document.querySelector(s), fmt=x=>x.toLocaleString('en-IN'),tags=x=>[...new Set(x.cuisines.split(',').map(t=>t.trim()))],esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+let view=0,rows=[],page=0,sort='rating',dir=-1
+function options(id,vals,format){for(let v of vals)$(id).add(new Option(format(v),v))}
+options('#c',[...new Set(data.flatMap(tags))].sort(),v=>v)
+options('#b',[50,100,150,200,250,300,350],v=>'Up to ₹'+v)
+options('#m',[20,25,30,35,40,45,50,60],v=>'≤ '+v+' min')
+function reset(){for(let x of document.querySelectorAll('select'))x.selectedIndex=0;$('#q').value='';render()}
+function go(i){
+ let change=(view===2)!==(i===2)
+ view=i;sort=i===2?'mean':'rating';dir=-1
+ document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('active',j===i))
+ $('#lead').textContent=['Explore 900 restaurant listings by cuisine, price for one and estimated delivery time.','Find a meal that fits your budget and delivery window.','A separate sample of 10,000 historical reviews across 100 restaurants.','How the datasets were collected, cleaned and compared.'][i]
+ for(let id of ['kind','speed','price','deal','bir'])$('#'+id).style.display=i===2?'none':''
+ for(let id of ['tools','quick'])$('#'+id).style.display=i===3?'none':''
+ if(change)reset();else render()
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>go(i))
+$('#clear').onclick=reset;$('#tools').oninput=()=>render()
+$('#bir').onclick=()=>{$('#c').value='Biryani';render()}
+$('#deal').onclick=()=>{$('#r').value=4;$('#m').value=30;$('#b').value=200;go(1)}
+$('#theme').onclick=()=>$('#theme').textContent=document.body.classList.toggle('dark')?'☀':'☾'
+const sum=k=>rows.reduce((a,x)=>a+x[k],0)
+function median(k){const a=rows.map(x=>x[k]).sort((a,b)=>a-b);return (a[Math.floor((a.length-1)/2)]+a[Math.floor(a.length/2)])/2}
+function chart(title,detail,map,key){
+ const pairs=Object.entries(map).sort((a,b)=>key==='c'?b[1]-a[1]:+a[0]-b[0]).slice(0,7),max=Math.max(...pairs.map(p=>p[1]))
+ return '<section><h2>'+title+'</h2><p>'+detail+'</p><div class="bars">'+pairs.map(([k,n])=>'<button class="bar" data-key="'+key+'" data-val="'+esc(k)+'"><span>'+(key==='b'?'₹':'')+esc(k)+'</span><i><em style="width:'+100*n/max+'%"></em></i><b>'+n+'</b></button>').join('')+'</div></section>'
+}
+function render(){
+ page=0
+ let rev=view===2,out=$('#body')
+ $('.metrics').innerHTML=''
+ if(view===3){out.innerHTML=document.querySelector('template').innerHTML;return}
+ rows=(rev?reviews:data).filter(x=>x.name.toLowerCase().includes($('#q').value.trim().toLowerCase())&&(rev?x.mean:x.rating)>=+$('#r').value&&(rev||((!$('#c').value||tags(x).includes($('#c').value))&&x.rupees<=+$('#b').value&&x.minutes<=+$('#m').value)))
+ let n=rows.length;$('#export').disabled=!n
+ if(!n){out.innerHTML='<section>No results. Try a wider budget or reset the filters.</section>';return}
+ let metrics=rev?[['Restaurants',n],['Review rows',fmt(sum('sample'))],['Numeric ratings',fmt(sum('rated'))],['Rated 4 or 5',(100*sum('high')/sum('rated')).toFixed(1)+'%']]:[['Listings',n],['Mean rating',(sum('rating')/n).toFixed(2)+' / 5'],['Median for one','₹'+median('rupees')],['Median estimate',median('minutes')+' min']]
+ $('.metrics').innerHTML=metrics.map(([k,v])=>'<section><div class="metric">'+k+'</div><strong>'+v+'</strong></section>').join('')
+ let groups={},prices={},picks=0
+ if(!rev)for(let x of rows){for(let t of tags(x))groups[t]=(groups[t]||0)+1;prices[x.rupees]=(prices[x.rupees]||0)+1;if(x.rating>=4&&x.minutes<=30&&x.rupees<=200)picks++}
+ out.innerHTML=(view===0?'<div class="grid">'+chart('Most listed cuisines','Select a cuisine to filter. Listings can have multiple tags.',groups,'c')+chart('Price for one','Listings at each price. Select a bar to set your maximum.',prices,'b')+'</div>':'')+(rev?'<div class="note">Restaurant means use numeric reviews only. '+(sum('sample')-sum('rated'))+' missing or nonnumeric ratings excluded in this selection.</div>':'<div class="note"><b>'+picks+' of '+n+'</b> matching listings have a rating of 4+, cost up to ₹200 per person and show a delivery estimate of 30 minutes or less.</div>')+'<section id="table"></section>'
+ table()
+}
+function table(){
+ let rev=view===2,cols=rev?{name:'Restaurant',mean:'Mean rating',rated:'Rated reviews',high:'4+ stars',low:'≤ 2 stars'}:{name:'Restaurant',cuisines:'Cuisines',rating:'Rating',rupees:'For one',minutes:'Estimate'}
+ rows.sort((a,b)=>dir*(typeof a[sort]==='string'?a[sort].localeCompare(b[sort]):a[sort]-b[sort])||a.name.localeCompare(b.name))
+ let size=view===0?5:15
+ $('#table').innerHTML='<div class="row"><h2>'+(rev?'Review sample':'Restaurant listings')+'</h2><small>Select a column to sort</small></div><div class="scroll"><table><thead><tr>'+Object.entries(cols).map(([k,label])=>'<th><button data-sort="'+k+'">'+label+(sort===k?(dir===1?' ↑':' ↓'):'')+'</button></th>').join('')+'</tr></thead><tbody>'+rows.slice(page*size,page*size+size).map(x=>'<tr>'+Object.keys(cols).map(k=>'<td>'+esc(k==='rupees'?'₹'+x[k]:k==='minutes'?x[k]+' min':k==='mean'?x[k].toFixed(2):x[k])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="row"><button '+(!page?'disabled':'')+' onclick="page--;table()">Previous</button>Page '+(page+1)+' of '+Math.ceil(rows.length/size)+'<button '+((page+1)*size>=rows.length?'disabled':'')+' onclick="page++;table()">Next</button></div>'
+}
+$('#body').onclick=e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.key){$('#'+d.key).value=d.val;render()}if(d.sort){dir=d.sort===sort?-dir:d.sort==='name'?1:-1;sort=d.sort;page=0;table()}}
+$('#export').onclick=()=>{
+ let quote=v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"'
+ let csv=[Object.keys(rows[0]),...rows.map(x=>Object.values(x))].map(a=>a.map(quote).join(',')).join('\r\n')
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv'}));a.download=view===2?'Hyderabad-reviews.csv':'Hyderabad-listings.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+render()
+</script>
+<template><section class="method" id="sources"><h2>Three independent samples</h2>
+<h3>Hyderabad listings</h3><p><a href="https://www.kaggle.com/datasets/rrkcoder/zomato-data-40k-restaurants-of-indias-100-cities">RRKCoder · Zomato India dataset</a> · 2023 archive · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. We filtered Location to Hyderabad, selected five fields and converted prices and minutes to numbers. The 900 listings contain 865 distinct source names. The source lacks branch IDs and neighbourhoods. Repeated names may represent separate outlets. Delivery estimates are not observed delivery times.</p>
+<h3>Restaurant reviews</h3><p><a href="https://www.kaggle.com/datasets/batjoker/zomato-restaurants-hyderabad">Chirag_ISB · Hyderabad restaurant reviews</a> · 2020 archive · CC0. This selected sample has 100 restaurants. We kept aggregate counts and means, excluding 39 missing or nonnumeric ratings from calculations. Reviewers and review text are omitted.</p>
+<h3>Global coverage</h3><p><a href="global.html">Open the original dashboard</a> for a separate 9,551-listing sample with 18 Hyderabad records. It reports costs for two. No totals or ratings are combined across sources.</p></section></template></html>
